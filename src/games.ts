@@ -59,7 +59,7 @@ export function setupGames(root: HTMLElement, { cards, topics, initialTopic, ini
     root.innerHTML = `<div class="game-shell">${html}</div>`;
     localize(root);
     if (focus) {
-      window.scrollTo(0, 0);
+      root.closest("main")?.scrollTo(0, 0);
       root.querySelector<HTMLElement>("[data-game-focus]")?.focus({ preventScroll: true });
     }
   };

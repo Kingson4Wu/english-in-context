@@ -468,7 +468,7 @@ async function render() {
   const selectedVideo = route === "/videos" ? params.get("v") : null;
   const videoTopic = params.get("topic") || "";
   if (selectedVideo && main.querySelector(".video-library")) {
-    videoListReturn = { topic: videoTopic, id: selectedVideo, scroll: window.scrollY };
+    videoListReturn = { topic: videoTopic, id: selectedVideo, scroll: main.scrollTop };
   }
   const restoreVideoList = route === "/videos" && !selectedVideo && main.querySelector(".video-detail") &&
     videoListReturn?.topic === videoTopic ? videoListReturn : null;
@@ -494,7 +494,7 @@ async function render() {
   if (route === "/videos") {
     main.innerHTML = '<p class="loading" role="status">正在载入视频…</p>';
     pageTitle = "视频 · SceneBento";
-    window.scrollTo(0, 0);
+    main.scrollTo(0, 0);
     updateLanguage();
     try {
       const [{ renderVideos }, videos] = await Promise.all([import("./videos.js"), loadPayload("videos.json")]);
@@ -508,7 +508,7 @@ async function render() {
       main.focus({ preventScroll: true });
       if (restoreVideoList) {
         main.querySelector<HTMLElement>(`[data-video-id="${CSS.escape(restoreVideoList.id)}"]`)?.focus({ preventScroll: true });
-        window.scrollTo(0, restoreVideoList.scroll);
+        main.scrollTo(0, restoreVideoList.scroll);
         videoListReturn = null;
       }
     } catch {
@@ -523,14 +523,14 @@ async function render() {
     if (gameView && gameView.query === (query || "")) {
       main.replaceChildren(gameView.element);
       pageTitle = "场景挑战 · SceneBento";
-      window.scrollTo(0, 0);
+      main.scrollTo(0, 0);
       updateLanguage();
       main.focus({ preventScroll: true });
       return;
     }
     main.innerHTML = '<div class="loading" role="status">正在载入游戏…</div>';
     pageTitle = "场景挑战 · SceneBento";
-    window.scrollTo(0, 0);
+    main.scrollTo(0, 0);
     updateLanguage();
     try {
       const [{ setupGames }, cards] = await Promise.all([import("./games.js"), loadPayload("game-cards.json")]);
@@ -554,7 +554,7 @@ async function render() {
   if (lesson && !lesson.html) {
     main.innerHTML = `<section class="reader"><header class="reader-head"><h1 data-lesson-title lang="zh-CN">${esc(title(lesson))}</h1></header><p class="loading" role="status">正在载入正文…</p></section>`;
     localizeUI();
-    window.scrollTo(0, 0);
+    main.scrollTo(0, 0);
     try {
       lesson.html = (await loadPayload(lesson.contentPath))[lesson.id];
       if (!lesson.html) throw new Error("Lesson body missing");
@@ -602,7 +602,7 @@ async function render() {
       : listening
         ? `${listeningSport ? listeningSport.name : ""}听力 · SceneBento`
         : "SceneBento";
-  window.scrollTo(0, 0);
+  main.scrollTo(0, 0);
   main.focus({ preventScroll: true });
   if (lesson) setupLesson(lesson, anchor);
   if (route === "/search") setupSearch();
