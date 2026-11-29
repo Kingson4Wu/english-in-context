@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f6f1">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="setup.css">
+  <link rel="icon" href="../icon-192.png">
+  <title data-zh="用 AI 练场景英语">Use SceneBento in your AI</title>
+  <script type="module" src="setup.js"></script>
+</head>
+<body class="ai-setup">
+  <header class="ai-top">
+    <a href="../" class="ai-back" aria-label="Back to SceneBento" data-zh-aria-label="返回 SceneBento"><span aria-hidden="true">←</span> SceneBento</a>
+    <div class="ai-top-actions">
+      <a class="outline" href="../share.html?target=ai" data-zh="分享设置页">Share setup page</a>
+      <button id="language-toggle" class="outline language-toggle" type="button" lang="zh-CN" aria-label="切换到简体中文">中文</button>
+    </div>
+  </header>
+  <main class="ai-main">
+    <section class="ai-lead">
+      <div>
+        <h1 data-zh="用 AI 练场景英语">Use SceneBento in your AI</h1>
+        <p data-zh="选择你的 AI 客户端，从真实场景开始练习，结束后再复盘。">Choose your client, start with a real scene, and review what you learned.</p>
+        <nav class="ai-actions" aria-label="On this page" data-zh-aria-label="页面导航">
+          <a class="action" href="#setup" data-zh="配置 SceneBento">Set up SceneBento</a>
+          <a class="outline" href="#start" data-zh="开始练习">Start practice</a>
+          <a class="outline" href="#review" data-zh="复盘与保存">Review and save</a>
+        </nav>
+      </div>
+      <img src="../game-art/workplace.webp" alt="" width="416" height="312">
+    </section>
+
+    <section class="ai-install" id="setup" aria-labelledby="install-title">
+      <h2 id="install-title" data-zh="配置 AI 客户端">Set up your AI client</h2>
+      <details class="ai-option" open>
+        <summary><span><strong data-zh="ChatGPT、Claude.ai 或其他聊天助手">ChatGPT, Claude.ai, or another chat assistant</strong><small data-zh="复制指令或上传文件">Copy a prompt or attach one file</small></span></summary>
+        <p data-zh="如果助手能打开链接，可以复制下方的练习指令。否则，请上传完整版 Markdown 文件，再请助手开始练习。如果客户端支持自定义 Skill，可以选择轻量版或离线版。">If your assistant can open links, copy a practice prompt below. Otherwise, attach the full Markdown file and ask to start a session. If your client supports custom Skills, choose one of the two editions.</p>
+        <div class="ai-actions">
+          <a class="action" href="scenebento-full-__VERSION__.md" download data-zh="下载完整版 Markdown">Download full Markdown</a>
+          <a class="outline" href="scenebento-skill-__VERSION__.zip" data-zh="轻量版 Skill">Lightweight Skill</a>
+          <a class="outline" href="scenebento-offline-skill-__VERSION__.zip" data-zh="离线版 Skill">Offline Skill</a>
+        </div>
+      </details>
+      <details class="ai-option">
+        <summary><span><strong data-zh="Codex 或 Claude Code">Codex or Claude Code</strong><small data-zh="安装兼容的插件">Install a compatible plugin</small></span></summary>
+        <p><span data-zh="在兼容的客户端中使用通用插件。如果使用 Claude Code，请解压对应插件并运行 ">Use the portable plugin in a supported client. For Claude Code, unzip its plugin and start it with </span><code>claude --plugin-dir /absolute/path/to/plugin</code><span data-zh="。Claude Code 插件内置本地 MCP，需要 Node.js 22 或更高版本。">. The Claude Code package bundles local MCP and requires Node.js 22 or later.</span></p>
+        <div class="ai-actions">
+          <a class="action" href="scenebento-plugin-__VERSION__.zip" data-zh="通用插件">Portable plugin</a>
+          <a class="outline" href="scenebento-claude-__VERSION__.zip" data-zh="Claude Code 插件">Claude Code plugin</a>
+        </div>
+      </details>
+      <details class="ai-option">
+        <summary><span><strong data-zh="支持 MCP 的客户端">MCP-compatible client</strong><small data-zh="连接公开课程库">Connect to the public library</small></span></summary>
+        <p data-zh="使用 Streamable HTTP 连接此地址。工具只读取公开课程和媒体资料。SceneBento 无需账户或 API 密钥。">Use Streamable HTTP with this endpoint. The tools only read public lessons and media. No account or API key is required on SceneBento.</p>
+        <pre id="remote-url"><code>https://scenebento-mcp.octopusgarage.workers.dev/mcp</code></pre>
+        <div class="ai-actions">
+          <button type="button" class="action" data-copy="#remote-url" data-zh="复制 MCP 地址">Copy MCP URL</button>
+          <a class="outline" href="scenebento-mcp-__VERSION__.zip" data-zh="下载本地 MCP">Download local MCP</a>
+        </div>
+        <details>
+          <summary data-zh="本地 stdio 配置">Local stdio configuration</summary>
+          <p data-zh="解压本地安装包，将路径替换为 server.mjs 的实际位置。需要 Node.js 22 或更高版本。">Unzip the local package and replace the path with the actual location of server.mjs. Requires Node.js 22 or later.</p>
+          <pre id="mcp-config"><code>{ "command": "node", "args": ["/absolute/path/server.mjs"] }</code></pre>
+          <div class="ai-actions"><button type="button" class="outline" data-copy="#mcp-config" data-zh="复制本地配置">Copy local configuration</button></div>
+        </details>
+      </details>
+    </section>
+
+    <section class="ai-panel" id="start" aria-labelledby="try-title">
+      <h2 id="try-title" data-zh="开始一轮练习">Start a session</h2>
+      <div class="ai-presets" role="group" aria-label="Choose an activity" data-zh-aria-label="选择练习方式">
+        <button type="button" data-preset="game" aria-pressed="true" data-zh="玩一轮">Play a round</button>
+        <button type="button" data-preset="roleplay" aria-pressed="false" data-zh="角色扮演">Role-play</button>
+        <button type="button" data-preset="listening" aria-pressed="false" data-zh="听力练习">Listening</button>
+      </div>
+      <label class="ai-prompt-label" for="practice-prompt" data-zh="发送给 AI 的练习指令">Prompt for your AI</label>
+      <textarea id="practice-prompt" readonly rows="4">Use SceneBento and help me choose a scene and practice mode. Follow https://octopusgarage.github.io/scenebento/ai/SKILL.md. Ask one question at a time and wait for my answer.</textarea>
+      <div class="ai-actions">
+        <button type="button" class="action" data-copy="#practice-prompt" data-zh="复制练习指令">Copy practice prompt</button>
+        <a href="SKILL.md" class="outline" data-zh="查看 Skill">Read the Skill</a>
+      </div>
+      <p class="ai-status" role="status" id="copy-status"></p>
+    </section>
+
+    <section class="ai-panel" id="review" aria-labelledby="review-title">
+      <h2 id="review-title" data-zh="复盘练习并保存笔记">Review and save your practice</h2>
+      <p data-zh="练习结束后，在同一对话中请助手整理学习笔记。确认内容后再保存到自己的笔记中。">After a session, ask for study notes from that conversation. Review the result before saving it in your own notes.</p>
+      <textarea id="review-prompt" aria-label="Study notes prompt" data-zh-aria-label="学习笔记指令" readonly rows="4">Create SceneBento study notes from this session. Include corrected expressions, one example from the scene, and a short retry. Use the title YYYY-MM-DD - Topic - Study Notes. Show me the notes before saving.</textarea>
+      <div class="ai-actions"><button type="button" class="action" data-copy="#review-prompt" data-zh="复制复盘指令">Copy review prompt</button></div>
+      <details class="ai-notes">
+        <summary data-zh="语音与资料访问">Voice and access</summary>
+        <p data-zh="如果 AI 客户端支持语音，可以直接使用它的语音功能。麦克风权限由客户端管理。遇到链接读取失败时，请上传完整版 Markdown 或提供相关课程内容。">Use your AI client's voice control if available. Installing a Skill or MCP does not activate a microphone. If link reading fails, attach the full Markdown or supply the relevant lesson.</p>
+      </details>
+    </section>
+    <footer class="ai-footer"><a href="https://github.com/OctopusGarage/scenebento/releases/tag/v__VERSION__" data-zh="GitHub 版本发布">GitHub release</a><a href="data/index.json" data-zh="课程与媒体目录">Course and media catalog</a><a href="SHA256SUMS" data-zh="下载校验和">Download checksums</a><a href="../reopen.html" data-zh="恢复应用">Recover the app</a></footer>
+  </main>
+</body>
+</html>

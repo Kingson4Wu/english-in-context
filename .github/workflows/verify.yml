@@ -1,0 +1,127 @@
+name: Verify, deploy, and release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scenebento-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm eval
+      - name: Preflight versioned release
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: python3 scripts/publish-ai.py preflight
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: ai-release
+          path: |
+            dist/ai/scenebento-*.zip
+            dist/ai/scenebento-full-*.md
+            dist/ai/SHA256SUMS
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: mcp-library
+          path: dist/ai/data
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy tested build
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  deploy-mcp:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: mcp-production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: mcp-library
+          path: dist/ai/data
+      - name: Deploy Worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "The mcp-production environment requires CLOUDFLARE_API_TOKEN."
+            exit 1
+          fi
+          pnpm dlx wrangler@4.169.0 deploy --config mcp/wrangler.jsonc
+      - run: pnpm exec tsx tests/remote-mcp.ts --release
+        timeout-minutes: 2
+
+  release:
+    needs: [deploy, deploy-mcp]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ai-release
+          path: dist/ai
+      - name: Check the deployed Pages checksum file
+        run: |
+          for attempt in {1..12}; do
+            if curl -fsS --max-time 10 "https://octopusgarage.github.io/scenebento/ai/SHA256SUMS?build=$GITHUB_SHA-$attempt" -o /tmp/pages-sha && cmp -s /tmp/pages-sha dist/ai/SHA256SUMS; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Pages does not yet serve the tested checksums."
+          exit 1
+      - run: python3 scripts/publish-ai.py publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

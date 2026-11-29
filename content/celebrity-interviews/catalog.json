@@ -1,0 +1,38 @@
+[
+  {
+    "file": "start.md",
+    "category": "主持与追问"
+  },
+  {
+    "file": "hosting.md",
+    "category": "主持与追问"
+  },
+  {
+    "file": "long-form.md",
+    "category": "主持与追问"
+  },
+  {
+    "file": "story.md",
+    "category": "故事与幽默"
+  },
+  {
+    "file": "career-and-publicity.md",
+    "category": "故事与幽默"
+  },
+  {
+    "file": "fallon.md",
+    "category": "官方素材"
+  },
+  {
+    "file": "conan.md",
+    "category": "官方素材"
+  },
+  {
+    "file": "red-carpet.md",
+    "category": "官方素材"
+  },
+  {
+    "file": "listening.md",
+    "category": "听力"
+  }
+]

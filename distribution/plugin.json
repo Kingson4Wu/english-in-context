@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "scenebento",
+  "version": "0.1.0",
+  "description": "Generate original English practice, grounded in a bilingual library of real-world situations and media.",
+  "homepage": "https://octopusgarage.github.io/scenebento/ai/",
+  "keywords": ["english", "learning", "role-play", "listening"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SceneBento",
+        "shortDescription": "Adaptive English games and role-play",
+        "defaultPrompt": ["Use SceneBento to help me choose a scenario and play one round."]
+      }
+    }
+  }
+}

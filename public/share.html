@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f6f1">
+  <title data-zh="分享 SceneBento">Share SceneBento</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./ai/setup.css">
+  <script type="module" src="./share.js"></script>
+</head>
+<body class="ai-setup">
+  <header class="ai-top">
+    <a href="./" class="ai-back" aria-label="Back to SceneBento" data-zh-aria-label="返回 SceneBento">← SceneBento</a>
+    <button id="language-toggle" class="outline language-toggle" type="button" lang="zh-CN" aria-label="切换到简体中文">中文</button>
+  </header>
+  <main class="ai-main">
+    <header class="ai-lead">
+      <div><h1 data-zh="分享 SceneBento">Share SceneBento</h1><p data-zh="复制公开链接，或在另一台设备上扫码打开。">Send a public link or scan the QR code to open it on another device.</p></div>
+      <img src="./icon-192.png" alt="" width="192" height="192">
+    </header>
+    <section class="ai-panel" aria-labelledby="share-heading">
+      <h2 id="share-heading" data-zh="选择分享内容">Choose a link</h2>
+      <div class="ai-presets" role="group" aria-label="Link to share" data-zh-aria-label="选择分享链接">
+        <button type="button" data-target="page" aria-pressed="true" data-zh="当前页面">Current page</button>
+        <button type="button" data-target="app" aria-pressed="false" data-zh="应用首页">App home</button>
+        <button type="button" data-target="ai" aria-pressed="false" data-zh="AI 陪练设置">AI setup</button>
+      </div>
+      <label class="ai-prompt-label" for="share-url" data-zh="公开链接">Public link</label>
+      <input id="share-url" type="url" value="https://octopusgarage.github.io/scenebento/" readonly>
+
+      <div class="ai-actions share-actions">
+        <button type="button" class="action" id="copy-link" data-zh="复制链接">Copy link</button>
+        <button type="button" class="outline" id="native-share" hidden data-zh="分享">Share</button>
+        <button type="button" class="outline" id="share-qr-image" hidden data-zh="分享二维码图片">Share QR image</button>
+        <a class="outline" id="download-qr" download="scenebento-qr.png" hidden data-zh="下载二维码">Download QR code</a>
+        <a class="outline" id="open-link" href="./" data-zh="打开链接">Open link</a>
+        <button type="button" class="outline" id="share-card-image" hidden data-zh="分享邀请卡图片">Share card image</button>
+        <a class="outline" id="save-invitation" download="scenebento-invitation.png" data-zh="保存邀请卡" hidden>Save invitation card</a>
+      </div>
+      <p class="ai-status" role="status"></p>
+      <button type="button" class="outline" id="retry-qr" hidden data-zh="重新生成二维码">Retry QR code</button>
+      <img class="share-qr" id="share-qr" alt="QR code for the selected link" data-zh-alt="当前链接的二维码" width="220" height="220" hidden>
+      <details class="share-instructions" id="invitation-preview" open hidden>
+        <summary data-zh="预览邀请卡">Preview invitation card</summary>
+        <img class="share-preview" id="card-preview" width="1080" height="1800" alt="SceneBento invitation card" data-zh-alt="SceneBento 邀请卡">
+      </details>
+      <details class="share-instructions" open>
+        <summary data-zh="怎么扫码、保存或安装？">How do I scan, save, or install?</summary>
+        <dl>
+          <dt data-zh="二维码在另一台设备上">QR code on another screen</dt>
+          <dd data-zh="打开手机相机，扫描二维码并点开识别到的链接。">Scan it with your phone’s camera and open the detected link.</dd>
+          <dt data-zh="二维码就在这台手机上">QR code on this phone</dt>
+          <dd data-zh="直接点上方的「打开链接」。如果收到的是图片，可先存到相册，再尝试长按识别二维码。">Tap Open link above. If you received an image, save it to Photos and try touching and holding the QR code to open it.</dd>
+          <dt data-zh="保存二维码或邀请卡">Save the QR code or invitation card</dt>
+          <dd data-zh="点下载，或长按预览图查看保存选项。iPhone 下载的 PNG 可在「文件」中查看；需要存进「照片」时，从图片的分享菜单选择「存储图像」。">Download the PNG, or touch and hold the preview for save options. On iPhone, find downloads in Files and use Save Image from the image’s share menu to add it to Photos.</dd>
+        </dl>
+        <a class="outline" href="./install.html" data-zh="查看安装指引">View installation guide</a>
+      </details>
+      <noscript><p>Use Open link to visit SceneBento. Enable JavaScript to switch the target or generate a QR code.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>

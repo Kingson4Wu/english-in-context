@@ -1,0 +1,50 @@
+[
+  {
+    "file": "start.md",
+    "category": "看食谱与视频"
+  },
+  {
+    "file": "recipe.md",
+    "category": "看食谱与视频"
+  },
+  {
+    "file": "prep.md",
+    "category": "备料与工具"
+  },
+  {
+    "file": "heat.md",
+    "category": "火候与做法"
+  },
+  {
+    "file": "baking.md",
+    "category": "火候与做法"
+  },
+  {
+    "file": "seasoning.md",
+    "category": "调味与补救"
+  },
+  {
+    "file": "dinner-workshop.md",
+    "category": "调味与补救"
+  },
+  {
+    "file": "safety.md",
+    "category": "食品安全"
+  },
+  {
+    "file": "meal-prep.md",
+    "category": "食品安全"
+  },
+  {
+    "file": "market.md",
+    "category": "菜市场购物"
+  },
+  {
+    "file": "watch.md",
+    "category": "原版素材"
+  },
+  {
+    "file": "listening.md",
+    "category": "听力"
+  }
+]

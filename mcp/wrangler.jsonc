@@ -1,0 +1,10 @@
+{
+  "name": "scenebento-mcp",
+  "main": "worker.ts",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": true,
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "../dist/ai/data", "binding": "LIBRARY", "run_worker_first": true },
+  "account_id": "057df7c08e1457f236e308a5d14c9934",
+  "observability": { "enabled": true }
+}

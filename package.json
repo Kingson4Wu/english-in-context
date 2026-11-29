@@ -1,0 +1,33 @@
+{
+  "name": "scenebento",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsx scripts/build.ts && tsx distribution/build.ts",
+    "eval": "pnpm typecheck && pnpm build && tsx tests/run.ts && tsx tests/games.ts && tsx tests/ai.ts && tsx tests/docs.ts",
+    "typecheck": "tsc --noEmit",
+    "mcp": "tsx mcp/stdio.ts",
+    "package:ai": "tsx distribution/build.ts",
+    "mcp:http": "tsx mcp/http.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "marked": "17.0.1",
+    "qrcode": "^1.5.4",
+    "sanitize-html": "2.17.0",
+    "zod": "^4.6.7"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/qrcode": "^1.5.6",
+    "@types/sanitize-html": "^2.16.2",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "version": "0.1.0"
+}

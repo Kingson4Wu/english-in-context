@@ -1,0 +1,82 @@
+[
+  {
+    "file": "daily.md",
+    "category": "日常协作"
+  },
+  {
+    "file": "handoff.md",
+    "category": "日常协作"
+  },
+  {
+    "file": "review.md",
+    "category": "评审与排障"
+  },
+  {
+    "file": "debugging.md",
+    "category": "评审与排障"
+  },
+  {
+    "file": "observability.md",
+    "category": "评审与排障"
+  },
+  {
+    "file": "frontend.md",
+    "category": "前端与后端"
+  },
+  {
+    "file": "backend.md",
+    "category": "前端与后端"
+  },
+  {
+    "file": "accessibility-review.md",
+    "category": "前端与后端"
+  },
+  {
+    "file": "product.md",
+    "category": "业务与数据"
+  },
+  {
+    "file": "data.md",
+    "category": "业务与数据"
+  },
+  {
+    "file": "algorithms.md",
+    "category": "算法与 AI"
+  },
+  {
+    "file": "ai.md",
+    "category": "算法与 AI"
+  },
+  {
+    "file": "systems.md",
+    "category": "系统设计"
+  },
+  {
+    "file": "release-delivery.md",
+    "category": "系统设计"
+  },
+  {
+    "file": "interview-coding.md",
+    "category": "技术面试"
+  },
+  {
+    "file": "interview-system.md",
+    "category": "技术面试"
+  },
+  {
+    "file": "interview-behavioral.md",
+    "category": "技术面试"
+  },
+  {
+    "file": "team-simulation.md",
+    "category": "综合实战"
+  },
+  {
+    "file": "quick-reference.md",
+    "category": "速查"
+  },
+  {
+    "file": "listening.md",
+    "category": "听力"
+  }
+]

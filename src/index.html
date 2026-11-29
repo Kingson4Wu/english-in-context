@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f4f6f1" />
+    <meta name="application-name" content="SceneBento" />
+    <meta name="apple-mobile-web-app-title" content="SceneBento" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta
+      name="description"
+      content="从工作、影视、家庭厨房到运动赛场，按场景查表达、听音频和练英语。"
+    />
+    <title>SceneBento</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a href="#content" class="skip">跳到内容</a>
+    <header class="top">
+      <div class="bar">
+        <a class="brand" href="#/"
+          ><img
+            class="mark"
+            src="./icon-192.png"
+            width="40"
+            height="40"
+            alt=""
+          /><span>SceneBento<small>场景英语</small></span></a
+        >
+        <nav id="desktop-nav" class="desktop-nav" aria-label="主导航">__NAVIGATION__</nav>
+        <div class="header-actions">
+          <button id="language-toggle" class="install language-toggle" type="button" data-language-toggle lang="en" aria-label="Switch to English">EN</button>
+          <a id="share" class="install" href="./share.html">分享</a>
+          <a id="install" class="install" href="./install.html">安装</a>
+        </div>
+      </div>
+    </header>
+    <aside class="update-notice" id="update-notice" aria-label="应用更新" hidden>
+      <span>新版课程已准备好</span>
+      <button type="button" class="outline">重新加载</button>
+    </aside>
+    <main id="content" tabindex="-1">
+      __PRACTICE_SHORTCUTS__
+      <p class="loading" role="status">正在加载资料…</p>
+    </main>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="主导航">__NAVIGATION__</nav>
+    <dialog id="share-dialog" aria-labelledby="share-title">
+      <form method="dialog">
+        <button class="close" aria-label="关闭">×</button>
+        <h2 id="share-title">分享 SceneBento</h2>
+        <p>发一个链接，或把 SceneBento 邀请卡送给朋友。</p>
+        <div class="share-actions">
+          <button type="button" class="action" data-share-link hidden>系统分享链接</button>
+          <button type="button" class="outline" data-copy-link>复制链接</button>
+        </div>
+        <label for="share-url">公开链接</label>
+        <input id="share-url" type="url" readonly>
+        <p role="status"></p>
+        <section class="share-instructions" aria-labelledby="share-card-title">
+          <h3 id="share-card-title">二维码邀请卡</h3>
+          <div class="share-actions">
+            <button type="button" class="action" data-share-card hidden>分享邀请卡图片</button>
+            <a class="outline" data-download-card download="scenebento-invitation.png" hidden>下载邀请卡</a>
+          </div>
+          <img class="share-preview" data-card-preview width="1080" height="1800" alt="SceneBento 邀请卡" hidden>
+        </section>
+        <details class="share-instructions" data-plain-qr>
+          <summary>单独保存二维码</summary>
+          <div class="share-actions">
+            <button type="button" class="outline" data-share-image hidden>分享二维码图片</button>
+            <a class="outline" data-download-qr download="scenebento-qr.png" hidden>下载二维码</a>
+          </div>
+          <img class="share-qr" data-share-qr alt="分享二维码" width="176" height="176" hidden>
+          <p data-save-hint hidden>也可长按二维码图片保存。</p>
+        </details>
+        <div class="ai-actions share-actions">
+          <a class="outline" href="./share.html" data-share-page>打开分享页</a>
+          <a class="outline" href="./install.html">安装 SceneBento</a>
+        </div>
+      </form>
+    </dialog>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

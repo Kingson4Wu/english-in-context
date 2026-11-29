@@ -1,0 +1,2461 @@
+[
+  {
+    "id": "basketball-1",
+    "lesson": "basketball/04-tactics",
+    "mode": "word",
+    "answer": "pick-and-roll",
+    "prompt": "有球掩护后，掩护人向篮筐顺下。",
+    "clue": "The screener rolls toward the rim after setting an on-ball screen.",
+    "aliases": [
+      "pick and roll"
+    ]
+  },
+  {
+    "id": "basketball-2",
+    "lesson": "basketball/04-tactics",
+    "mode": "word",
+    "answer": "pick-and-pop",
+    "prompt": "有球掩护后，掩护人外弹到投篮位置。",
+    "clue": "The screener moves out for a jump shot after screening.",
+    "aliases": [
+      "pick and pop"
+    ]
+  },
+  {
+    "id": "basketball-3",
+    "lesson": "basketball/04-tactics",
+    "mode": "word",
+    "answer": "drop coverage",
+    "prompt": "掩护者的防守人退守较深位置，保护篮筐。",
+    "clue": "The screener’s defender stays deeper to protect the rim.",
+    "aliases": [
+      "drop"
+    ]
+  },
+  {
+    "id": "basketball-4",
+    "lesson": "basketball/01-vocabulary",
+    "mode": "word",
+    "answer": "box out",
+    "prompt": "抢篮板前先卡住对手，让对手远离篮板落点。",
+    "clue": "Use body position to keep an opponent away from a rebound.",
+    "aliases": [
+      "block out"
+    ]
+  },
+  {
+    "id": "basketball-5",
+    "lesson": "basketball/02-commentary",
+    "mode": "word",
+    "answer": "pull up",
+    "prompt": "持球人运球时停下来直接跳投。",
+    "clue": "Stop off the dribble and rise for a jump shot.",
+    "aliases": [
+      "pull-up",
+      "pull up for a jumper",
+      "pull-up jumper"
+    ]
+  },
+  {
+    "id": "basketball-6",
+    "lesson": "basketball/09-listening",
+    "mode": "word",
+    "answer": "transition defense",
+    "prompt": "球权转换后，球队赶回去阻止对方快速得分。",
+    "clue": "The defense gets back after a change of possession.",
+    "aliases": [
+      "transition defence"
+    ]
+  },
+  {
+    "id": "football-7",
+    "lesson": "football/05-rules",
+    "mode": "word",
+    "answer": "offside position",
+    "prompt": "描述一名球员在队友触球时的越位站位，尚未判断其是否参与进攻。",
+    "clue": "The position alone does not establish an offence.",
+    "aliases": []
+  },
+  {
+    "id": "football-8",
+    "lesson": "football/05-rules",
+    "mode": "word",
+    "answer": "offside offence",
+    "prompt": "球员处于越位位置并以规则规定的方式参与了进攻，构成违例。",
+    "clue": "An offside position becomes punishable when the player becomes involved in active play.",
+    "aliases": [
+      "offside offense"
+    ]
+  },
+  {
+    "id": "football-9",
+    "lesson": "football/premier-league-set-pieces",
+    "mode": "word",
+    "answer": "second ball",
+    "prompt": "争抢或解围后落下、双方可以再争的球。",
+    "clue": "A ball that becomes available after the initial challenge or clearance.",
+    "aliases": []
+  },
+  {
+    "id": "football-10",
+    "lesson": "football/build-up-clinic",
+    "mode": "word",
+    "answer": "play through the press",
+    "prompt": "传球穿过对手的压迫线，而非从外围绕开。",
+    "clue": "Progress by passing between pressing opponents.",
+    "aliases": []
+  },
+  {
+    "id": "football-11",
+    "lesson": "football/premier-league-classic-highlights",
+    "mode": "word",
+    "answer": "volley",
+    "prompt": "来球弹地之前直接凌空击球。",
+    "clue": "Strike the ball in the air before it bounces.",
+    "aliases": [
+      "a volley"
+    ]
+  },
+  {
+    "id": "football-12",
+    "lesson": "football/matchday-english",
+    "mode": "word",
+    "answer": "turnstile",
+    "prompt": "球迷检票入场时通过的闸机。",
+    "clue": "A gate fans pass through after scanning their tickets.",
+    "aliases": [
+      "a turnstile"
+    ]
+  },
+  {
+    "id": "tennis-13",
+    "lesson": "tennis/05-rules",
+    "mode": "word",
+    "answer": "set point",
+    "prompt": "赢下下一分即可赢下这一盘。",
+    "clue": "One point away from winning the set.",
+    "aliases": []
+  },
+  {
+    "id": "tennis-14",
+    "lesson": "tennis/05-rules",
+    "mode": "word",
+    "answer": "match point",
+    "prompt": "赢下下一分即可赢下整场比赛。",
+    "clue": "One point away from winning the match.",
+    "aliases": []
+  },
+  {
+    "id": "tennis-15",
+    "lesson": "tennis/05-rules",
+    "mode": "word",
+    "answer": "break point",
+    "prompt": "接发球一方赢下下一分即可拿下对手的发球局。",
+    "clue": "The receiver can win the server’s game on the next point.",
+    "aliases": []
+  },
+  {
+    "id": "tennis-16",
+    "lesson": "tennis/doubles-communication",
+    "mode": "word",
+    "answer": "poach",
+    "prompt": "双打网前人横移，抢截对方打来的回球。",
+    "clue": "The net player moves across to intercept a return.",
+    "aliases": []
+  },
+  {
+    "id": "tennis-17",
+    "lesson": "tennis/02-commentary",
+    "mode": "word",
+    "answer": "down the line",
+    "prompt": "球沿同侧边线方向打出。",
+    "clue": "The shot travels along the sideline on the same side.",
+    "aliases": []
+  },
+  {
+    "id": "tennis-18",
+    "lesson": "tennis/01-vocabulary",
+    "mode": "word",
+    "answer": "service line",
+    "prompt": "与球网平行、标记发球区后界的线。",
+    "clue": "The line parallel to the net that marks the back of the service boxes.",
+    "aliases": [
+      "the service line"
+    ]
+  },
+  {
+    "id": "cooking-19",
+    "lesson": "cooking/heat",
+    "mode": "word",
+    "answer": "simmer",
+    "prompt": "汤以很轻的幅度冒小泡，继续煮到土豆变软。",
+    "clue": "Cook gently with small bubbles.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-20",
+    "lesson": "cooking/heat",
+    "mode": "word",
+    "answer": "blanch",
+    "prompt": "蔬菜短时间入沸水焯一下。",
+    "clue": "Cook briefly in boiling water.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-21",
+    "lesson": "cooking/heat",
+    "mode": "word",
+    "answer": "sear",
+    "prompt": "用很高的热量快速让牛排表面形成焦褐色外壳。",
+    "clue": "Use high heat to quickly brown and form a crust on the surface.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-22",
+    "lesson": "cooking/prep",
+    "mode": "word",
+    "answer": "dice",
+    "prompt": "把洋葱切成小方块。",
+    "clue": "Cut the onion into small cubes.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-23",
+    "lesson": "cooking/market",
+    "mode": "word",
+    "answer": "fillet",
+    "prompt": "沿骨分离鱼肉，切下鱼片。",
+    "clue": "Cut the flesh away from the bones of a fish.",
+    "aliases": [
+      "filet"
+    ]
+  },
+  {
+    "id": "cooking-24",
+    "lesson": "cooking/meal-prep",
+    "mode": "word",
+    "answer": "portion it out",
+    "prompt": "把一锅熟食分装成几份。",
+    "clue": "Divide the cooked food into individual servings.",
+    "aliases": [
+      "portion out",
+      "portion the food out"
+    ]
+  },
+  {
+    "id": "workplace-25",
+    "lesson": "workplace/scenario-09",
+    "mode": "word",
+    "answer": "reduce the scope",
+    "prompt": "在交付日期不变的情况下缩小承诺的功能范围。",
+    "clue": "Keep the date and make the promised work smaller.",
+    "aliases": [
+      "cut the scope"
+    ]
+  },
+  {
+    "id": "workplace-26",
+    "lesson": "workplace/scenario-19",
+    "mode": "word",
+    "answer": "propose an alternative time",
+    "prompt": "如果赶不上约定的回复时刻，请提出另一个时间。",
+    "clue": "Suggest a different time you can commit to.",
+    "aliases": [
+      "suggest an alternative time",
+      "propose another time",
+      "suggest another time"
+    ]
+  },
+  {
+    "id": "workplace-27",
+    "lesson": "workplace/scenario-08",
+    "mode": "word",
+    "answer": "next update",
+    "prompt": "还不知道恢复时间。你承诺 15:00 UTC 再通报一次状态。「下次更新」怎么说？",
+    "clue": "The next scheduled communication, rather than the recovery time.",
+    "aliases": [
+      "the next update",
+      "next status update"
+    ]
+  },
+  {
+    "id": "workplace-28",
+    "lesson": "workplace/listening",
+    "mode": "word",
+    "answer": "defer",
+    "prompt": "把导出功能推迟到后面的阶段处理。",
+    "clue": "Put off a feature until a later stage.",
+    "aliases": [
+      "postpone"
+    ]
+  },
+  {
+    "id": "workplace-29",
+    "lesson": "workplace/study-plan",
+    "mode": "word",
+    "answer": "trade-off",
+    "prompt": "先发摘要能帮助讨论，但会遗漏尚未验证的指标。这个取舍叫什么？",
+    "clue": "A gain in one respect comes with a cost in another.",
+    "aliases": [
+      "tradeoff"
+    ]
+  },
+  {
+    "id": "workplace-30",
+    "lesson": "workplace/scenario-03",
+    "mode": "word",
+    "answer": "success criteria",
+    "prompt": "讨论需求时，明确达到什么条件才算完成目标。",
+    "clue": "The conditions used to decide whether a goal was met.",
+    "aliases": [
+      "criteria for success"
+    ]
+  },
+  {
+    "id": "software-engineering-31",
+    "lesson": "software-engineering/release-delivery",
+    "mode": "word",
+    "answer": "canary",
+    "prompt": "把新版本先开放给少量流量，再与对照比较。",
+    "clue": "A small release group gets the new version before wider rollout.",
+    "aliases": [
+      "canary release",
+      "canary deployment",
+      "canary rollout",
+      "a canary release",
+      "a canary deployment",
+      "a canary rollout"
+    ]
+  },
+  {
+    "id": "software-engineering-32",
+    "lesson": "software-engineering/release-delivery",
+    "mode": "word",
+    "answer": "rollback",
+    "prompt": "发布后退回之前的服务版本。",
+    "clue": "Return the service to a previous version.",
+    "aliases": [
+      "roll back"
+    ]
+  },
+  {
+    "id": "software-engineering-33",
+    "lesson": "software-engineering/release-delivery",
+    "mode": "word",
+    "answer": "smoke test",
+    "prompt": "发布后快速验证最关键的用户路径是否能跑通。",
+    "clue": "A quick check that the main flows work.",
+    "aliases": [
+      "a smoke test"
+    ]
+  },
+  {
+    "id": "software-engineering-34",
+    "lesson": "software-engineering/backend",
+    "mode": "word",
+    "answer": "idempotent",
+    "prompt": "重复执行同一请求的预期服务端效果与执行一次相同。",
+    "clue": "Repeating the request has the same intended effect as making it once.",
+    "aliases": []
+  },
+  {
+    "id": "software-engineering-35",
+    "lesson": "software-engineering/observability",
+    "mode": "word",
+    "answer": "trace",
+    "prompt": "记录一次请求经过多个服务的完整路径。这个可观测性信号叫什么？",
+    "clue": "A signal representing the path that one request takes across components.",
+    "aliases": [
+      "distributed trace"
+    ]
+  },
+  {
+    "id": "software-engineering-36",
+    "lesson": "software-engineering/accessibility-review",
+    "mode": "word",
+    "answer": "accessible name",
+    "prompt": "辅助技术能够识别控件的名称，例如图标保存按钮叫 Save。",
+    "clue": "The name assistive technology uses to identify a control.",
+    "aliases": []
+  },
+  {
+    "id": "tv-series-37",
+    "lesson": "tv-series/captions-and-sound",
+    "mode": "word",
+    "answer": "dubbed audio",
+    "prompt": "用另一种语言重新录制对白的配音音轨。",
+    "clue": "A voice track with dialogue recorded in another language.",
+    "aliases": [
+      "dubbed track"
+    ]
+  },
+  {
+    "id": "tv-series-38",
+    "lesson": "tv-series/captions-and-sound",
+    "mode": "word",
+    "answer": "audio description",
+    "prompt": "通过额外旁白描述关键画面信息。",
+    "clue": "A narration describes relevant visual details.",
+    "aliases": []
+  },
+  {
+    "id": "tv-series-39",
+    "lesson": "tv-series/got-register",
+    "mode": "word",
+    "answer": "heir",
+    "prompt": "会继承头衔或财产的人，开头的 h 不发音。",
+    "clue": "A person who will inherit a title or property.",
+    "aliases": [
+      "an heir"
+    ]
+  },
+  {
+    "id": "tv-series-40",
+    "lesson": "tv-series/got-subtext",
+    "mode": "word",
+    "answer": "softened refusal",
+    "prompt": "I'm afraid I can't offer that 的决定很明确，开头缓和语气。这种回应叫什么？",
+    "clue": "A clear no delivered with a softening phrase.",
+    "aliases": [
+      "polite refusal",
+      "a softened refusal",
+      "a polite refusal"
+    ]
+  },
+  {
+    "id": "tv-series-41",
+    "lesson": "tv-series/retell-an-episode",
+    "mode": "word",
+    "answer": "spoiler",
+    "prompt": "在对方观看前透露重要情节。",
+    "clue": "Information that reveals a major plot point before someone watches.",
+    "aliases": [
+      "a spoiler"
+    ]
+  },
+  {
+    "id": "tv-series-42",
+    "lesson": "tv-series/captions-and-sound",
+    "mode": "word",
+    "answer": "captions",
+    "prompt": "屏幕文字除了对白，还可标注说话者和有意义的声响。",
+    "clue": "On-screen text can include dialogue, speaker labels and important sounds.",
+    "aliases": [
+      "closed captions",
+      "captions for the deaf and hard of hearing",
+      "sdh"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-43",
+    "lesson": "celebrity-interviews/hosting",
+    "mode": "word",
+    "answer": "follow-up question",
+    "prompt": "主持人根据嘉宾刚讲的细节继续追问。",
+    "clue": "A question that builds on something the guest just said.",
+    "aliases": [
+      "a follow-up question"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-44",
+    "lesson": "celebrity-interviews/story",
+    "mode": "word",
+    "answer": "callback",
+    "prompt": "再次提起前面出现过的梗来制造笑点。",
+    "clue": "A joke refers back to something mentioned earlier.",
+    "aliases": [
+      "a callback"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-45",
+    "lesson": "celebrity-interviews/story",
+    "mode": "word",
+    "answer": "deadpan",
+    "prompt": "一本正经地讲出本身很好笑或荒诞的话。",
+    "clue": "Deliver a joke with a straight face.",
+    "aliases": []
+  },
+  {
+    "id": "celebrity-interviews-46",
+    "lesson": "celebrity-interviews/hosting",
+    "mode": "word",
+    "answer": "hold that thought",
+    "prompt": "请嘉宾先记住这个想法，广告回来后再讲。",
+    "clue": "Ask someone to keep an idea in mind until the conversation resumes.",
+    "aliases": []
+  },
+  {
+    "id": "celebrity-interviews-47",
+    "lesson": "celebrity-interviews/story",
+    "mode": "word",
+    "answer": "punchline",
+    "prompt": "铺垫后带来反差、让笑话成立的那一句。",
+    "clue": "The final line that makes a joke land.",
+    "aliases": [
+      "the punchline"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-48",
+    "lesson": "celebrity-interviews/career-and-publicity",
+    "mode": "word",
+    "answer": "audition",
+    "prompt": "演员为了获得角色而做的试演。",
+    "clue": "A performance given as part of being considered for a role.",
+    "aliases": [
+      "an audition"
+    ]
+  },
+  {
+    "id": "real-nba-murray",
+    "lesson": "basketball/basketball-practice",
+    "mode": "listen",
+    "provider": "NBA",
+    "url": "https://www.youtube.com/watch?v=zHf8ta6eVAM",
+    "locate": "听压哨一攻，留意解说怎么描述投篮距离。",
+    "prompt": "这球是在什么情况下出手的？",
+    "answer": "A heave from around half court",
+    "options": [
+      "A free throw after the buzzer",
+      "A layup after a steal"
+    ],
+    "clue": "Murray launches a long shot from around half court to beat the buzzer.",
+    "title": "Jamal Murray · 中线附近的压哨球",
+    "group": "比赛解说"
+  },
+  {
+    "id": "real-nba-brunson",
+    "lesson": "basketball/basketball-practice",
+    "mode": "listen",
+    "provider": "ESPN",
+    "url": "https://www.youtube.com/watch?v=HLtRtMJKNkA",
+    "locate": "听 Brunson 夺冠后的采访，留意他们正在谈哪项赛事。",
+    "prompt": "采访发生在 Knicks 赢得哪项赛事之后？",
+    "answer": "The NBA Cup",
+    "options": [
+      "The NBA Finals",
+      "The All-Star Game"
+    ],
+    "clue": "Brunson was interviewed after New York won the 2025 NBA Cup.",
+    "title": "Jalen Brunson 谈 NBA Cup 夺冠",
+    "group": "赛后与媒体采访",
+    "fallbackUrl": "https://www.nba.com/news/nba-cup-mvp-jalen-brunson-leads-knicks"
+  },
+  {
+    "id": "real-fifa-final",
+    "lesson": "football/02-commentary",
+    "mode": "listen",
+    "provider": "FIFA",
+    "url": "https://www.youtube.com/watch?v=IipmpVcISXE",
+    "locate": "听完最后一粒点球，记下解说宣布哪支球队夺冠。",
+    "prompt": "最后一粒点球之后，解说宣布哪队夺冠？",
+    "answer": "Argentina",
+    "options": [
+      "France",
+      "Brazil"
+    ],
+    "clue": "Gonzalo Montiel converts the final penalty and the commentator names Argentina as champions.",
+    "title": "2022 世界杯决赛 · 冠军诞生",
+    "group": "比赛解说",
+    "fallbackUrl": "https://www.fifa.com/en/watch/63XwuAOoqYgNW0Q3E9PxJG"
+  },
+  {
+    "id": "real-pl-rose",
+    "lesson": "football/premier-league-classic-highlights",
+    "mode": "listen",
+    "provider": "Tottenham Hotspur",
+    "url": "https://www.youtube.com/watch?v=DlYJJoildXE",
+    "locate": "找上半场 Rose 的进球，听解说怎样描述他的射门。",
+    "prompt": "Rose 是怎样处理门将击出的来球的？",
+    "answer": "He struck it on the volley",
+    "options": [
+      "He brought it down and then shot",
+      "He headed the ball back across goal"
+    ],
+    "clue": "He hit the falling ball before it bounced.",
+    "title": "Danny Rose 的北伦敦德比凌空球",
+    "group": "英超",
+    "fallbackUrl": "https://www.premierleague.com/en/news/4114942",
+    "externalOnly": true
+  },
+  {
+    "id": "real-rg-final",
+    "lesson": "tennis/03-interviews",
+    "mode": "listen",
+    "provider": "Roland-Garros",
+    "url": "https://www.youtube.com/watch?v=Ps8O7BPTKUU",
+    "locate": "听颁奖致辞开头，注意 Alcaraz 首先向谁致意。",
+    "prompt": "Alcaraz 开头先向谁致意？",
+    "answer": "Jannik Sinner",
+    "options": [
+      "The chair umpire",
+      "His coach"
+    ],
+    "clue": "Alcaraz begins by congratulating his opponent, Jannik Sinner, and his team.",
+    "title": "2025 法网决赛 · Alcaraz 颁奖致辞",
+    "group": "球员采访",
+    "fallbackUrl": "https://www.rolandgarros.com/en-us/article/rg2025-mens-final-sinner-alcaraz"
+  },
+  {
+    "id": "real-hbo-ladder",
+    "lesson": "tv-series/got-subtext",
+    "mode": "listen",
+    "provider": "HBO",
+    "url": "https://www.youtube.com/watch?v=HDjNcqQs1yM&t=131s",
+    "locate": "听 Littlefinger 在结尾使用 ladder 比喻的句子。",
+    "prompt": "在这段话里，梯子最贴近哪层含义？",
+    "answer": "A chance to climb socially or gain power",
+    "options": [
+      "A literal way to leave the room",
+      "A promise to protect Varys"
+    ],
+    "clue": "Littlefinger presents upheaval as an opportunity to rise.",
+    "title": "权力的游戏 · Littlefinger 与 Varys",
+    "group": "剧集对白"
+  },
+  {
+    "id": "real-hbo-speaker",
+    "lesson": "tv-series/scene-workshop",
+    "mode": "listen",
+    "provider": "Rotten Tomatoes TV",
+    "url": "https://www.youtube.com/watch?v=dfZIeHSiqUc",
+    "locate": "听电话里的人建议趁办公室安静时行动，留意提到哪一天。",
+    "prompt": "对方建议挑哪一天去处理文件？",
+    "answer": "Thanksgiving",
+    "options": [
+      "Christmas Day",
+      "New Year’s Day"
+    ],
+    "clue": "One speaker says the suggested day is Thanksgiving, when the office will be quiet.",
+    "title": "继承之战 · 电话里的文件处理计划",
+    "group": "剧集对白",
+    "fallbackUrl": "https://www.youtube.com/watch?v=nEG2yNdQC7A"
+  },
+  {
+    "id": "real-conan-rudd",
+    "lesson": "celebrity-interviews/conan",
+    "mode": "listen",
+    "provider": "Team Coco",
+    "url": "https://www.youtube.com/watch?v=YIp9bEV2-GI&t=294s",
+    "locate": "听 Paul Rudd 加入访谈时怎样介绍接下来会放的内容。",
+    "prompt": "这一段的笑点如何展开？",
+    "answer": "An expected clip turns into a recurring gag",
+    "options": [
+      "The guest immediately ends the interview",
+      "The presenter reads an unrelated weather report"
+    ],
+    "clue": "Rudd sets up a clip and uses his recurring Mac and Me gag.",
+    "title": "Conan · Paul Rudd 的回扣笑点",
+    "group": "电视访谈"
+  },
+  {
+    "id": "real-conan-ford",
+    "lesson": "celebrity-interviews/conan",
+    "mode": "listen",
+    "provider": "Team Coco",
+    "url": "https://www.youtube.com/watch?v=jpDaDYQEkKo&t=702s",
+    "locate": "从约 11:42 的早期演艺经历听起，留意有人建议 Ford 做什么。",
+    "prompt": "Ford 刚入行时，有人建议他做什么？",
+    "answer": "Change his name",
+    "options": [
+      "Leave the interview midway",
+      "Reject every acting role"
+    ],
+    "clue": "Someone suggested that Harrison Ford change his name.",
+    "title": "Conan · Harrison Ford 的早期经历",
+    "group": "播客访谈",
+    "fallbackUrl": "https://teamcoco.com/podcasts/conan-obrien-needs-a-friend/episodes/harrison-ford"
+  },
+  {
+    "id": "real-ted-hail",
+    "lesson": "workplace/scenario-13",
+    "mode": "listen",
+    "provider": "TED",
+    "url": "https://www.youtube.com/watch?v=eIho2S0ZahI&t=195s",
+    "locate": "先听讲者解释 HAIL 四个字母，再用原站讲稿复核。",
+    "prompt": "HAIL 的 H 代表什么？",
+    "answer": "Honesty",
+    "options": [
+      "Humor",
+      "Hesitation"
+    ],
+    "clue": "Julian Treasure uses H for honesty.",
+    "title": "Julian Treasure · 怎样说话更容易被听进去",
+    "group": "演讲",
+    "fallbackUrl": "https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen?view=transcript"
+  },
+  {
+    "id": "real-cloud-canary",
+    "lesson": "software-engineering/release-delivery",
+    "mode": "listen",
+    "provider": "Google Cloud Tech",
+    "url": "https://www.youtube.com/watch?v=ArDuQDjW-DQ&t=384s",
+    "locate": "从官方视频标注的 Canary releases 章节开始听。",
+    "prompt": "这里的 canary release 指哪种做法？",
+    "answer": "Expose the new release to a limited share of traffic",
+    "options": [
+      "Route all traffic to the new service immediately",
+      "Delete the old service before testing"
+    ],
+    "clue": "A limited rollout allows comparison before wider exposure.",
+    "title": "Cloud Run · 灰度发布",
+    "group": "技术讲解"
+  },
+  {
+    "id": "real-woks-eggs",
+    "lesson": "cooking/watch",
+    "mode": "listen",
+    "provider": "The Woks of Life",
+    "url": "https://www.youtube.com/watch?v=N7G-aETYhu8&t=366s",
+    "locate": "听第一次炒鸡蛋的步骤，留意鸡蛋熟后要先做什么。",
+    "prompt": "炒好的鸡蛋在番茄炒好之前怎么处理？",
+    "answer": "Take them out and set them aside",
+    "options": [
+      "Leave them in the wok under the tomatoes",
+      "Put them in cold water"
+    ],
+    "clue": "The eggs are removed and added back after the tomatoes have cooked.",
+    "title": "番茄炒蛋 · 先炒蛋还是先炒番茄",
+    "group": "烹饪教学",
+    "fallbackUrl": "https://thewoksoflife.com/stir-fried-tomato-and-egg/"
+  },
+  {
+    "id": "real-pl-chiesa",
+    "lesson": "football/premier-league-match-labs",
+    "mode": "listen",
+    "provider": "Liverpool FC",
+    "title": "Liverpool 对 Bournemouth · 末段重新领先",
+    "group": "英超",
+    "url": "https://www.youtube.com/watch?v=rU_A6aSZTtw&t=672s",
+    "locate": "听 2–2 后的片段，跟住领先方和比分变化。",
+    "prompt": "谁帮助 Liverpool 从 2–2 改写为 3–2？",
+    "answer": "Federico Chiesa",
+    "options": [
+      "Mohamed Salah",
+      "Antoine Semenyo"
+    ],
+    "clue": "Chiesa restored the lead before Salah added a fourth.",
+    "fallbackUrl": "https://www.premierleague.com/en/news/4379905/90th-minute-drama-highlights-liverpool-4-2-bournemouth"
+  },
+  {
+    "id": "real-pl-tanaka",
+    "lesson": "football/premier-league-match-labs",
+    "mode": "listen",
+    "provider": "Leeds United",
+    "title": "Leeds 对 Liverpool · 补时追平",
+    "group": "英超",
+    "url": "https://www.youtube.com/watch?v=iQKuaUK72X8&t=120s",
+    "locate": "找下半场补时 Leeds 的最后一球。",
+    "prompt": "Ao Tanaka 的进球有什么结果？",
+    "answer": "Leeds equalised to make it 3–3",
+    "options": [
+      "Leeds took a 4–3 lead",
+      "Liverpool took the lead for the first time"
+    ],
+    "clue": "Tanaka salvaged a point for Leeds with a late equaliser.",
+    "fallbackUrl": "https://www.premierleague.com/en/news/4491901/leeds-united-3-3-liverpool-watch-extended-highlights-and-full-match",
+    "externalOnly": true
+  },
+  {
+    "id": "real-ao-sinner",
+    "lesson": "tennis/match-report-lab",
+    "mode": "listen",
+    "provider": "Australian Open",
+    "title": "2024 澳网决赛 · Sinner 首夺大满贯",
+    "group": "比赛解说",
+    "url": "https://www.youtube.com/watch?v=FQxTbCczz-g",
+    "locate": "听最后一分后的解说，留意 maiden 在这里指什么。",
+    "prompt": "解说用 maiden major 描述了 Sinner 的什么成就？",
+    "answer": "His first major title",
+    "options": [
+      "His first appearance in a major",
+      "His first title of any kind"
+    ],
+    "clue": "The commentator calls this his maiden major, meaning his first Grand Slam title.",
+    "fallbackUrl": "https://ausopen.com/articles/news/top-five-matches-australian-open-2024"
+  },
+  {
+    "id": "real-rg-championship",
+    "lesson": "tennis/03-interviews",
+    "mode": "listen",
+    "provider": "Roland-Garros",
+    "title": "2025 法网决赛 · Sinner 颁奖致辞",
+    "group": "球员采访",
+    "url": "https://www.youtube.com/watch?v=MQfJS13LTlw",
+    "locate": "留意 Sinner 开头把讲话和打球放在一起比较时怎么说。",
+    "prompt": "Sinner 在颁奖台上开玩笑说，现在哪件事更容易？",
+    "answer": "Playing tennis",
+    "options": [
+      "Giving a speech",
+      "Watching the match"
+    ],
+    "clue": "Sinner jokes that it is easier to play than to speak at that moment.",
+    "fallbackUrl": "https://www.rolandgarros.com/en-us/video/2025-edition-carlos-alcaraz-jannik-sinner-mens-final-full-match"
+  },
+  {
+    "id": "real-woks-onion",
+    "lesson": "cooking/prep",
+    "mode": "listen",
+    "provider": "Jamie Oliver",
+    "title": "切洋葱 · 哪一端先保留",
+    "group": "烹饪教学",
+    "url": "https://www.youtube.com/watch?v=fs8cQ_tjsF8",
+    "locate": "听讲者解释修根端时为什么要留一点根。",
+    "prompt": "切丁前为什么先留着根端？",
+    "answer": "It helps hold the onion layers together",
+    "options": [
+      "It prevents the onion from browning",
+      "It makes the onion taste sweeter"
+    ],
+    "clue": "He leaves enough of the root intact to hold the onion together while he cuts it."
+  },
+  {
+    "id": "real-woks-broccoli",
+    "lesson": "cooking/watch",
+    "mode": "listen",
+    "provider": "The Woks of Life",
+    "title": "鸡肉西兰花 · 勾芡",
+    "group": "烹饪教学",
+    "url": "https://www.youtube.com/watch?v=K47wi0Vb-Tc&t=300s",
+    "locate": "从调制勾芡水的段落听起，记下讲者点名的淀粉。",
+    "prompt": "讲者用哪种淀粉调制 slurry？",
+    "answer": "Cornstarch",
+    "options": [
+      "Potato starch",
+      "Tapioca starch"
+    ],
+    "clue": "He calls the thickener a cornstarch slurry and names cornstarch in the instructions.",
+    "fallbackUrl": "https://thewoksoflife.com/chinese-chicken-broccoli-brown-sauce/"
+  },
+  {
+    "id": "real-headlee-listen",
+    "lesson": "workplace/scenario-13",
+    "mode": "listen",
+    "provider": "TED",
+    "title": "Celeste Headlee · 如何听对方讲话",
+    "group": "演讲",
+    "url": "https://www.youtube.com/watch?v=R1vskiVDwl4&t=260s",
+    "locate": "找演讲第一项建议，先听，再用讲稿验证。",
+    "prompt": "第一项建议强调交谈时别做什么？",
+    "answer": "Multitask",
+    "options": [
+      "Ask an open-ended question",
+      "Admit you don’t know something"
+    ],
+    "clue": "The first tip is to stay present in the conversation instead of multitasking.",
+    "fallbackUrl": "https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation?view=transcript"
+  },
+  {
+    "id": "real-conan-lego",
+    "lesson": "celebrity-interviews/conan",
+    "mode": "listen",
+    "provider": "Team Coco",
+    "title": "Conan · 嘉宾登场前的闲聊",
+    "group": "播客访谈",
+    "url": "https://teamcoco.com/video/conafan-anthony",
+    "locate": "听播客开场的玩笑，留意主持人问两人是否留下了对方的联系方式。",
+    "prompt": "他们半开玩笑地问 Matt 有没有和 Ford 交换什么？",
+    "answer": "Phone numbers",
+    "options": [
+      "Email addresses",
+      "Signed photos"
+    ],
+    "clue": "The hosts joke about whether Matt and Harrison Ford exchanged phone numbers."
+  },
+  {
+    "id": "real-cloud-hidden",
+    "lesson": "software-engineering/release-delivery",
+    "mode": "listen",
+    "provider": "Google Cloud Tech",
+    "title": "Cloud Run · 隐藏发布",
+    "group": "技术讲解",
+    "url": "https://www.youtube.com/watch?v=ArDuQDjW-DQ&t=677s",
+    "locate": "从标记的章节开始，听讲者如何描述逐步对用户开放功能的做法。",
+    "prompt": "这里用实验控制什么？",
+    "answer": "Which users see a feature",
+    "options": [
+      "When the database is retired",
+      "How many servers are monitored"
+    ],
+    "clue": "The chapter covers hidden rollouts using experiments."
+  },
+  {
+    "id": "cat-basketball",
+    "mode": "cats",
+    "lesson": "basketball/01-vocabulary",
+    "prompt": "两只猫身后的墙上挂着什么？",
+    "answer": "A basketball hoop",
+    "options": [
+      "A scoreboard",
+      "A tennis net"
+    ],
+    "clue": "球掉进或穿过篮圈时，可以用 the ball goes through the hoop。",
+    "alt": "两只猫在室内球场；后墙上有一块篮板，板下装有金属圆环和悬垂的网。"
+  },
+  {
+    "id": "cat-football",
+    "mode": "cats",
+    "lesson": "football/01-vocabulary",
+    "prompt": "两只猫追着球跑。它们身后的设施怎么说？",
+    "answer": "A goal",
+    "options": [
+      "A corner flag",
+      "A bench"
+    ],
+    "clue": "Goal 在这里指有门柱、横梁和球网的球门，也可指进球。",
+    "alt": "两只猫在草地追球，身后有两根立柱、一根横梁和一张网。"
+  },
+  {
+    "id": "cat-tennis",
+    "mode": "cats",
+    "lesson": "tennis/01-vocabulary",
+    "prompt": "哪样东西紧挨着虎斑猫的前爪？",
+    "answer": "A tennis ball",
+    "options": [
+      "A racket",
+      "A water bottle"
+    ],
+    "clue": "黄色的球在虎斑猫前爪旁。球拍在画面左下方。",
+    "alt": "白猫旁边地上有球拍，虎斑猫前爪旁有一个黄色小球。"
+  },
+  {
+    "id": "cat-cooking",
+    "mode": "cats",
+    "lesson": "cooking/prep",
+    "prompt": "白猫旁边的碗里放着什么工具？",
+    "answer": "A whisk",
+    "options": [
+      "A colander",
+      "A rolling pin"
+    ],
+    "clue": "Whisk 是打蛋器。Colander 是沥水篮，rolling pin 是擀面杖。",
+    "alt": "两只猫在厨房台边，中间的碗里有一件手柄连着数根弯曲金属丝的工具。"
+  },
+  {
+    "id": "cat-workplace",
+    "mode": "cats",
+    "lesson": "workplace/scenario-19",
+    "prompt": "如果需要问清什么时候能收到回复，虎斑猫接哪一句？",
+    "answer": "When do you expect to hear back?",
+    "options": [
+      "So everyone has already confirmed?",
+      "Could you cancel the meeting?"
+    ],
+    "clue": "Hear back 指收到对方回复。When do you expect …? 询问预期时间，可用于协调。",
+    "alt": "两只猫在办公桌和便笺板旁。",
+    "dialogue": [
+      "Friday works for me, but I haven’t heard back from the others.",
+      "…"
+    ]
+  },
+  {
+    "id": "cat-software-engineering",
+    "mode": "cats",
+    "lesson": "software-engineering/release-delivery",
+    "prompt": "怎样回应白猫，才能先验证新版，再决定是否扩大流量？",
+    "answer": "Let’s compare the canary with the control first.",
+    "options": [
+      "Let’s switch all traffic over now.",
+      "Let’s remove the control before we check the metrics."
+    ],
+    "clue": "Canary 是小范围发布；control 是对照组。先比较，再决定是否扩大。",
+    "alt": "两只猫在电脑和键盘旁。",
+    "dialogue": [
+      "The new build is live for five percent of users.",
+      "…"
+    ]
+  },
+  {
+    "id": "cat-tv-series",
+    "mode": "cats",
+    "lesson": "tv-series/got-subtext",
+    "prompt": "白猫这句话是什么语气？",
+    "answer": "A softened refusal",
+    "options": [
+      "A tentative yes",
+      "A promise to reconsider"
+    ],
+    "clue": "I’m afraid 缓和语气，I can’t agree 是明确的拒绝。",
+    "alt": "两只猫坐在沙发上。",
+    "dialogue": [
+      "I’m afraid I can’t agree to those terms.",
+      "I see."
+    ]
+  },
+  {
+    "id": "cat-celebrity-interviews",
+    "mode": "cats",
+    "lesson": "celebrity-interviews/hosting",
+    "prompt": "白猫说自己差点离开。虎斑猫怎样顺着这个细节追问？",
+    "answer": "What made you stay?",
+    "options": [
+      "What’s the title of your next project?",
+      "Where did you grow up?"
+    ],
+    "clue": "这句跟着嘉宾刚说的事问原因，是 follow-up question。",
+    "alt": "白猫坐在访谈椅上，虎斑猫在话筒旁。",
+    "dialogue": [
+      "I almost walked out before they called my name.",
+      "…"
+    ]
+  },
+  {
+    "id": "real-fallon-kidman",
+    "lesson": "celebrity-interviews/fallon",
+    "mode": "listen",
+    "provider": "The Tonight Show Starring Jimmy Fallon",
+    "title": "Fallon · Nicole Kidman 回忆两人初次见面",
+    "group": "电视访谈",
+    "url": "https://www.youtube.com/watch?v=qtsNbxgPngA",
+    "locate": "听 Fallon 复述朋友打来的电话，注意朋友给出的见面理由。",
+    "prompt": "据 Fallon 回忆，朋友当时提到哪部电影可能是见面的原因？",
+    "answer": "Bewitched",
+    "options": [
+      "Moulin Rouge!",
+      "The Others"
+    ],
+    "clue": "Fallon recalls his friend saying it might be about a part in Bewitched."
+  },
+  {
+    "id": "basketball-practice-01",
+    "lesson": "basketball/02-commentary",
+    "mode": "word",
+    "answer": "a buzzer-beater",
+    "prompt": "压哨命中的一球。",
+    "clue": "A made shot released before time expires.",
+    "aliases": [
+      "buzzer beater"
+    ]
+  },
+  {
+    "id": "basketball-practice-02",
+    "lesson": "basketball/01-vocabulary",
+    "mode": "word",
+    "answer": "an offensive rebound",
+    "prompt": "进攻方在自己投篮不中后抢到的篮板。",
+    "clue": "The shooting team retrieves its own missed shot.",
+    "aliases": [
+      "offensive rebound"
+    ]
+  },
+  {
+    "id": "basketball-practice-03",
+    "lesson": "basketball/04-tactics",
+    "mode": "word",
+    "answer": "help defense",
+    "prompt": "队友在持球人摆脱原防守人后过来协防。",
+    "clue": "A teammate steps in to contain the ball when the primary defender is beaten.",
+    "aliases": [
+      "help defence"
+    ]
+  },
+  {
+    "id": "basketball-practice-04",
+    "lesson": "basketball/04-tactics",
+    "mode": "word",
+    "answer": "a mismatch",
+    "prompt": "换防后形成明显的身高或速度优势。",
+    "clue": "A defensive matchup gives the offense a clear size or speed advantage.",
+    "aliases": [
+      "mismatch"
+    ]
+  },
+  {
+    "id": "basketball-practice-05",
+    "lesson": "basketball/02-commentary",
+    "mode": "word",
+    "answer": "a fast-break layup",
+    "prompt": "快攻中用上篮完成终结。",
+    "clue": "A layup that finishes a fast break.",
+    "aliases": [
+      "fast break layup"
+    ]
+  },
+  {
+    "id": "basketball-practice-06",
+    "lesson": "basketball/05-rules",
+    "mode": "word",
+    "answer": "a shot clock violation",
+    "prompt": "进攻计时归零前没有完成符合要求的投篮。",
+    "clue": "The offense fails to produce a legal shot before its time limit.",
+    "aliases": [
+      "shot clock violation"
+    ]
+  },
+  {
+    "id": "basketball-practice-07",
+    "lesson": "basketball/02-commentary",
+    "mode": "word",
+    "answer": "a go-ahead three",
+    "prompt": "一记让本方从平局或落后变为领先的三分球。",
+    "clue": "A three-pointer that gives the shooting team the lead.",
+    "aliases": [
+      "go-ahead three"
+    ]
+  },
+  {
+    "id": "basketball-practice-08",
+    "lesson": "basketball/03-interviews",
+    "mode": "word",
+    "answer": "we stayed composed",
+    "prompt": "赛后说球队在压力下保持了冷静。",
+    "clue": "We kept our cool under pressure.",
+    "aliases": []
+  },
+  {
+    "id": "basketball-practice-09",
+    "lesson": "basketball/06-statistics",
+    "mode": "word",
+    "answer": "turnover margin",
+    "prompt": "本队与对手的失误次数之差。",
+    "clue": "The difference in turnovers between two teams.",
+    "aliases": []
+  },
+  {
+    "id": "basketball-practice-10",
+    "lesson": "basketball/04-tactics",
+    "mode": "word",
+    "answer": "a backdoor cut",
+    "prompt": "进攻球员趁防守人过度封锁接球路线，切向篮筐。",
+    "clue": "An off-ball player cuts behind an overplaying defender.",
+    "aliases": [
+      "backdoor cut"
+    ]
+  },
+  {
+    "id": "football-practice-01",
+    "lesson": "football/02-commentary",
+    "mode": "word",
+    "answer": "an equaliser",
+    "prompt": "让落后的一方把比分扳平的进球。",
+    "clue": "A goal that brings the score level.",
+    "aliases": [
+      "equalizer",
+      "equaliser",
+      "an equalizer"
+    ]
+  },
+  {
+    "id": "football-practice-02",
+    "lesson": "football/02-commentary",
+    "mode": "word",
+    "answer": "a cutback",
+    "prompt": "从底线附近向后回传给插上的队友。",
+    "clue": "A pass played back from near the byline.",
+    "aliases": [
+      "cutback"
+    ]
+  },
+  {
+    "id": "football-practice-03",
+    "lesson": "football/02-commentary",
+    "mode": "word",
+    "answer": "a deflection",
+    "prompt": "球碰到另一名球员后改变了方向。",
+    "clue": "The ball changes direction after hitting another player.",
+    "aliases": [
+      "deflection"
+    ]
+  },
+  {
+    "id": "football-practice-04",
+    "lesson": "football/02-commentary",
+    "mode": "word",
+    "answer": "off the woodwork",
+    "prompt": "皮球击中门柱或横梁后弹回来。",
+    "clue": "The ball comes back off the post or crossbar.",
+    "aliases": []
+  },
+  {
+    "id": "football-practice-05",
+    "lesson": "football/04-tactics",
+    "mode": "word",
+    "answer": "a low block",
+    "prompt": "防守方收缩到靠近己方球门的区域。",
+    "clue": "A team defends deep in a compact shape.",
+    "aliases": [
+      "low block"
+    ]
+  },
+  {
+    "id": "football-practice-06",
+    "lesson": "football/premier-league-set-pieces",
+    "mode": "word",
+    "answer": "an inswinger",
+    "prompt": "传向球门方向内旋的定位球。",
+    "clue": "A set-piece delivery that curls towards the goal.",
+    "aliases": [
+      "inswinger"
+    ]
+  },
+  {
+    "id": "football-practice-07",
+    "lesson": "football/02-commentary",
+    "mode": "word",
+    "answer": "stoppage time",
+    "prompt": "裁判为换人、伤停等比赛中断所补的时间。",
+    "clue": "Time added for delays in a half.",
+    "aliases": [
+      "added time",
+      "injury time"
+    ]
+  },
+  {
+    "id": "football-practice-08",
+    "lesson": "football/06-statistics",
+    "mode": "word",
+    "answer": "a clean sheet",
+    "prompt": "一支球队整场没有丢球。",
+    "clue": "A team goes through the match without conceding.",
+    "aliases": [
+      "clean sheet"
+    ]
+  },
+  {
+    "id": "football-practice-09",
+    "lesson": "football/04-tactics",
+    "mode": "word",
+    "answer": "an overlap",
+    "prompt": "队友从边路持球人外侧向前套上。",
+    "clue": "A teammate runs past the ball carrier on the outside.",
+    "aliases": [
+      "overlap"
+    ]
+  },
+  {
+    "id": "football-practice-10",
+    "lesson": "football/03-interviews",
+    "mode": "word",
+    "answer": "we took our chances",
+    "prompt": "赛后说球队把握住了出现的进球机会。",
+    "clue": "We converted the opportunities we had.",
+    "aliases": []
+  },
+  {
+    "id": "tennis-practice-01",
+    "lesson": "tennis/02-commentary",
+    "mode": "word",
+    "answer": "an unforced error",
+    "prompt": "没有受到明显逼迫却自己打丢的一球。",
+    "clue": "A miss that is not attributed to strong pressure from the opponent.",
+    "aliases": [
+      "unforced error"
+    ]
+  },
+  {
+    "id": "tennis-practice-02",
+    "lesson": "tennis/02-commentary",
+    "mode": "word",
+    "answer": "a forehand winner",
+    "prompt": "一记正手击球直接得分，解说将这一分归为主动打出的制胜分。",
+    "clue": "A clean winning shot hit with the forehand.",
+    "aliases": [
+      "forehand winner"
+    ]
+  },
+  {
+    "id": "tennis-practice-03",
+    "lesson": "tennis/05-rules",
+    "mode": "word",
+    "answer": "a double fault",
+    "prompt": "同一分，两次发球都没有成功。",
+    "clue": "Both serve attempts fail, costing the server the point.",
+    "aliases": [
+      "double fault"
+    ]
+  },
+  {
+    "id": "tennis-practice-04",
+    "lesson": "tennis/02-commentary",
+    "mode": "word",
+    "answer": "hold serve",
+    "prompt": "赢下自己的发球局。",
+    "clue": "Win your own service game.",
+    "aliases": [
+      "hold",
+      "hold your serve"
+    ]
+  },
+  {
+    "id": "tennis-practice-05",
+    "lesson": "tennis/04-tactics",
+    "mode": "word",
+    "answer": "a drop shot",
+    "prompt": "轻打过网、让球落得很短的一击。",
+    "clue": "A softly hit ball that lands just over the net.",
+    "aliases": [
+      "drop shot"
+    ]
+  },
+  {
+    "id": "tennis-practice-06",
+    "lesson": "tennis/04-tactics",
+    "mode": "word",
+    "answer": "a passing shot",
+    "prompt": "把球打过上网的对手身边。",
+    "clue": "A shot hit past an opponent at net.",
+    "aliases": [
+      "passing shot"
+    ]
+  },
+  {
+    "id": "tennis-practice-07",
+    "lesson": "tennis/01-vocabulary",
+    "mode": "word",
+    "answer": "a changeover",
+    "prompt": "在换边时进行的短暂停歇。",
+    "clue": "The break when the players change ends.",
+    "aliases": [
+      "changeover"
+    ]
+  },
+  {
+    "id": "tennis-practice-08",
+    "lesson": "tennis/doubles-communication",
+    "mode": "word",
+    "answer": "I’ve got it",
+    "prompt": "双打中告知队友这球由自己处理。",
+    "clue": "Tell your partner that you will take the ball.",
+    "aliases": [
+      "I've got it",
+      "I got it"
+    ]
+  },
+  {
+    "id": "tennis-practice-09",
+    "lesson": "tennis/point-construction",
+    "mode": "word",
+    "answer": "a deep return",
+    "prompt": "接发球打得很长，落点接近底线。",
+    "clue": "A return that lands close to the baseline.",
+    "aliases": [
+      "deep return"
+    ]
+  },
+  {
+    "id": "tennis-practice-10",
+    "lesson": "tennis/match-report-lab",
+    "mode": "word",
+    "answer": "come back from two sets down",
+    "prompt": "在盘分落后两盘之后完成逆转。",
+    "clue": "Recover after falling behind by two sets.",
+    "aliases": [
+      "recover from two sets down"
+    ]
+  },
+  {
+    "id": "workplace-practice-01",
+    "lesson": "workplace/scenario-01",
+    "mode": "word",
+    "answer": "I’m tied up right now",
+    "prompt": "告诉同事自己眼下忙不过来。",
+    "clue": "Say you are busy and unavailable at the moment.",
+    "aliases": [
+      "I'm tied up right now"
+    ]
+  },
+  {
+    "id": "workplace-practice-02",
+    "lesson": "workplace/quick-messages",
+    "mode": "word",
+    "answer": "circle back",
+    "prompt": "晚些时候重新讨论这个话题。",
+    "clue": "Return to a topic later.",
+    "aliases": [
+      "revisit this"
+    ]
+  },
+  {
+    "id": "workplace-practice-03",
+    "lesson": "workplace/quick-messages",
+    "mode": "word",
+    "answer": "keep me posted",
+    "prompt": "请对方有新进展就通知自己。",
+    "clue": "Ask someone to keep giving you updates.",
+    "aliases": [
+      "keep me updated"
+    ]
+  },
+  {
+    "id": "workplace-practice-04",
+    "lesson": "workplace/phrases-02",
+    "mode": "word",
+    "answer": "bring you up to speed",
+    "prompt": "让刚加入的人快速了解事情进展。",
+    "clue": "Catch someone up on recent developments.",
+    "aliases": [
+      "get you up to speed"
+    ]
+  },
+  {
+    "id": "workplace-practice-05",
+    "lesson": "workplace/phrases-03",
+    "mode": "word",
+    "answer": "a rough estimate",
+    "prompt": "暂时给出大概的数字，精度有限。",
+    "clue": "An approximate figure without a detailed calculation.",
+    "aliases": [
+      "rough estimate",
+      "ballpark estimate"
+    ]
+  },
+  {
+    "id": "workplace-practice-06",
+    "lesson": "workplace/phrases-04",
+    "mode": "word",
+    "answer": "raise a concern",
+    "prompt": "在讨论中主动说出自己的担忧。",
+    "clue": "Bring a potential problem to the group’s attention.",
+    "aliases": [
+      "flag a concern"
+    ]
+  },
+  {
+    "id": "workplace-practice-07",
+    "lesson": "workplace/practice-review",
+    "mode": "word",
+    "answer": "get sign-off",
+    "prompt": "取得有审批权的人正式同意。",
+    "clue": "Obtain formal approval to proceed.",
+    "aliases": [
+      "get approval"
+    ]
+  },
+  {
+    "id": "workplace-practice-08",
+    "lesson": "workplace/practice-release",
+    "mode": "word",
+    "answer": "a contingency plan",
+    "prompt": "如果原方案出问题时的备用方案。",
+    "clue": "A plan prepared for a possible problem.",
+    "aliases": [
+      "contingency plan"
+    ]
+  },
+  {
+    "id": "workplace-practice-09",
+    "lesson": "workplace/phrases-05",
+    "mode": "word",
+    "answer": "the next steps",
+    "prompt": "开完会后确认接下来要做的事。",
+    "clue": "The actions to take after a discussion.",
+    "aliases": [
+      "next steps"
+    ]
+  },
+  {
+    "id": "workplace-practice-10",
+    "lesson": "workplace/quick-messages",
+    "mode": "word",
+    "answer": "just to clarify",
+    "prompt": "在继续之前先用一句简短的话核对理解。",
+    "clue": "Introduce a question to make sure you understood correctly.",
+    "aliases": [
+      "to clarify"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-01",
+    "lesson": "software-engineering/review",
+    "mode": "word",
+    "answer": "a breaking change",
+    "prompt": "升级后会使现有调用方需要修改代码的改动。",
+    "clue": "A change that is incompatible with existing consumers.",
+    "aliases": [
+      "breaking change"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-02",
+    "lesson": "software-engineering/debugging",
+    "mode": "word",
+    "answer": "reproduce the issue",
+    "prompt": "按可重复的步骤重现同一个故障。",
+    "clue": "Make the same failure happen again under known conditions.",
+    "aliases": [
+      "reproduce the bug"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-03",
+    "lesson": "software-engineering/frontend",
+    "mode": "word",
+    "answer": "a stale response",
+    "prompt": "较早的请求较晚返回，结果已经过时。",
+    "clue": "A response that no longer reflects the latest request or state.",
+    "aliases": [
+      "stale response"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-04",
+    "lesson": "software-engineering/backend",
+    "mode": "word",
+    "answer": "rate limiting",
+    "prompt": "限制某客户端一段时间内能发多少请求。",
+    "clue": "Limit how many requests a client can send in a period.",
+    "aliases": []
+  },
+  {
+    "id": "software-engineering-practice-05",
+    "lesson": "software-engineering/observability",
+    "mode": "word",
+    "answer": "tail latency",
+    "prompt": "分布最慢一端的响应耗时，比如第 99 百分位。",
+    "clue": "The response times in the slow end of a distribution.",
+    "aliases": []
+  },
+  {
+    "id": "software-engineering-practice-06",
+    "lesson": "software-engineering/algorithms",
+    "mode": "word",
+    "answer": "linear time",
+    "prompt": "计算成本随输入规模按比例增长。",
+    "clue": "Running time grows in proportion to input size.",
+    "aliases": [
+      "O(n)"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-07",
+    "lesson": "software-engineering/interview-system",
+    "mode": "word",
+    "answer": "a bottleneck",
+    "prompt": "限制系统整体吞吐量的那个环节。",
+    "clue": "A constrained part of a system that limits overall throughput.",
+    "aliases": [
+      "bottleneck"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-08",
+    "lesson": "software-engineering/ai",
+    "mode": "word",
+    "answer": "a holdout set",
+    "prompt": "留出来、不参与模型训练的数据集。",
+    "clue": "Data kept separate from training for evaluation.",
+    "aliases": [
+      "holdout set"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-09",
+    "lesson": "software-engineering/release-delivery",
+    "mode": "word",
+    "answer": "a feature flag",
+    "prompt": "可以控制功能是否对用户开放的开关。",
+    "clue": "A switch that controls whether a feature is enabled.",
+    "aliases": [
+      "feature flag"
+    ]
+  },
+  {
+    "id": "software-engineering-practice-10",
+    "lesson": "software-engineering/handoff",
+    "mode": "word",
+    "answer": "a workaround",
+    "prompt": "根因还没修复时暂时绕过问题的做法。",
+    "clue": "A temporary way to avoid a problem while the root cause remains.",
+    "aliases": [
+      "workaround"
+    ]
+  },
+  {
+    "id": "tv-series-practice-01",
+    "lesson": "tv-series/viewing",
+    "mode": "word",
+    "answer": "a cold open",
+    "prompt": "片头或片题出现之前先播的一段正片。",
+    "clue": "A scene that plays before the title sequence.",
+    "aliases": [
+      "cold open"
+    ]
+  },
+  {
+    "id": "tv-series-practice-02",
+    "lesson": "tv-series/genres",
+    "mode": "word",
+    "answer": "an ensemble cast",
+    "prompt": "由多位重要角色共同撑起故事的演员阵容。",
+    "clue": "A cast with several major characters sharing the spotlight.",
+    "aliases": [
+      "ensemble cast"
+    ]
+  },
+  {
+    "id": "tv-series-practice-03",
+    "lesson": "tv-series/retell-an-episode",
+    "mode": "word",
+    "answer": "a cliffhanger",
+    "prompt": "在冲突尚未解决的紧张时刻结束一集。",
+    "clue": "An ending that leaves a suspenseful situation unresolved.",
+    "aliases": [
+      "cliffhanger"
+    ]
+  },
+  {
+    "id": "tv-series-practice-04",
+    "lesson": "tv-series/got-subtext",
+    "mode": "word",
+    "answer": "a veiled threat",
+    "prompt": "措辞听着委婉，但实际上是在威胁对方。",
+    "clue": "A threat expressed indirectly.",
+    "aliases": [
+      "veiled threat"
+    ]
+  },
+  {
+    "id": "tv-series-practice-05",
+    "lesson": "tv-series/got-register",
+    "mode": "word",
+    "answer": "bend the knee",
+    "prompt": "在权力斗争中下跪表示效忠。",
+    "clue": "Kneel in submission or pledge allegiance.",
+    "aliases": []
+  },
+  {
+    "id": "tv-series-practice-06",
+    "lesson": "tv-series/got-register",
+    "mode": "word",
+    "answer": "pledge allegiance",
+    "prompt": "正式宣誓效忠某个人或势力。",
+    "clue": "Make a formal promise of loyalty.",
+    "aliases": [
+      "swear allegiance"
+    ]
+  },
+  {
+    "id": "tv-series-practice-07",
+    "lesson": "tv-series/scene-workshop",
+    "mode": "word",
+    "answer": "read between the lines",
+    "prompt": "从没有明说的话里推断含义。",
+    "clue": "Infer a meaning the speaker did not state directly.",
+    "aliases": []
+  },
+  {
+    "id": "tv-series-practice-08",
+    "lesson": "tv-series/captions-and-sound",
+    "mode": "word",
+    "answer": "background dialogue",
+    "prompt": "主要角色说话时，背景里隐约传来的对话。",
+    "clue": "Speech heard behind the main dialogue.",
+    "aliases": []
+  },
+  {
+    "id": "tv-series-practice-09",
+    "lesson": "tv-series/retell-an-episode",
+    "mode": "word",
+    "answer": "a flashback",
+    "prompt": "剧情切回到更早发生的一幕。",
+    "clue": "A scene showing events from an earlier time.",
+    "aliases": [
+      "flashback"
+    ]
+  },
+  {
+    "id": "tv-series-practice-10",
+    "lesson": "tv-series/everyday",
+    "mode": "word",
+    "answer": "you’re kidding",
+    "prompt": "听到意外消息时口语化表达「你开玩笑吧」。",
+    "clue": "An informal reaction to surprising news.",
+    "aliases": [
+      "you're kidding",
+      "you're joking"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-01",
+    "lesson": "celebrity-interviews/hosting",
+    "mode": "word",
+    "answer": "an icebreaker",
+    "prompt": "用来缓和气氛的轻松开场。",
+    "clue": "A light opening to make people feel comfortable.",
+    "aliases": [
+      "icebreaker"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-02",
+    "lesson": "celebrity-interviews/career-and-publicity",
+    "mode": "word",
+    "answer": "a press junket",
+    "prompt": "宣传期集中进行的一系列媒体采访。",
+    "clue": "A round of media interviews promoting a project.",
+    "aliases": [
+      "press junket"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-03",
+    "lesson": "celebrity-interviews/story",
+    "mode": "word",
+    "answer": "an anecdote",
+    "prompt": "嘉宾分享的一小段个人经历。",
+    "clue": "A brief personal story.",
+    "aliases": [
+      "anecdote"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-04",
+    "lesson": "celebrity-interviews/hosting",
+    "mode": "word",
+    "answer": "set up the clip",
+    "prompt": "播放片段之前交代背景和看点。",
+    "clue": "Introduce the context before a short video plays.",
+    "aliases": [
+      "introduce the clip"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-05",
+    "lesson": "celebrity-interviews/long-form",
+    "mode": "word",
+    "answer": "a tangent",
+    "prompt": "谈话暂时转到和原问题关系不大的话题。",
+    "clue": "A detour from the main topic of conversation.",
+    "aliases": [
+      "tangent"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-06",
+    "lesson": "celebrity-interviews/story",
+    "mode": "word",
+    "answer": "self-deprecating humor",
+    "prompt": "通过调侃自己制造笑点。",
+    "clue": "Jokes made at one’s own expense.",
+    "aliases": [
+      "self-deprecating humour"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-07",
+    "lesson": "celebrity-interviews/fallon",
+    "mode": "word",
+    "answer": "a celebrity impression",
+    "prompt": "模仿名人说话或动作，让人听出是谁。",
+    "clue": "Mimic a famous person’s voice or mannerisms for entertainment.",
+    "aliases": [
+      "celebrity impression"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-08",
+    "lesson": "celebrity-interviews/hosting",
+    "mode": "word",
+    "answer": "bring the conversation back",
+    "prompt": "把偏离主题的对话拉回原来的问题。",
+    "clue": "Return the exchange to the original topic.",
+    "aliases": [
+      "steer back to the topic"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-09",
+    "lesson": "celebrity-interviews/red-carpet",
+    "mode": "word",
+    "answer": "a sound bite",
+    "prompt": "适合被单独剪出来引用的一小段发言。",
+    "clue": "A short, quotable segment of speech.",
+    "aliases": [
+      "sound bite",
+      "soundbite"
+    ]
+  },
+  {
+    "id": "celebrity-interviews-practice-10",
+    "lesson": "celebrity-interviews/career-and-publicity",
+    "mode": "word",
+    "answer": "behind the scenes",
+    "prompt": "谈制作过程中观众平时看不到的细节。",
+    "clue": "Describe work that happened out of public view.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-practice-01",
+    "lesson": "cooking/prep",
+    "mode": "word",
+    "answer": "mince",
+    "prompt": "把蒜切得非常细碎。",
+    "clue": "Chop garlic into very small pieces.",
+    "aliases": [
+      "finely chop"
+    ]
+  },
+  {
+    "id": "cooking-practice-02",
+    "lesson": "cooking/prep",
+    "mode": "word",
+    "answer": "slice thinly",
+    "prompt": "把食材切成很薄的片。",
+    "clue": "Cut the ingredient into thin pieces.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-practice-03",
+    "lesson": "cooking/heat",
+    "mode": "word",
+    "answer": "deglaze",
+    "prompt": "往热锅加液体，把锅底粘住的焦香碎屑溶开。",
+    "clue": "Add liquid to loosen the browned bits from the pan.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-practice-04",
+    "lesson": "cooking/heat",
+    "mode": "word",
+    "answer": "render the fat",
+    "prompt": "用加热让食材里的脂肪慢慢融出来。",
+    "clue": "Use heat to melt fat out of an ingredient.",
+    "aliases": [
+      "render fat"
+    ]
+  },
+  {
+    "id": "cooking-practice-05",
+    "lesson": "cooking/baking",
+    "mode": "word",
+    "answer": "fold in",
+    "prompt": "轻柔地把另一种材料翻拌进面糊。",
+    "clue": "Incorporate an ingredient with gentle lifting motions.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-practice-06",
+    "lesson": "cooking/seasoning",
+    "mode": "word",
+    "answer": "season to taste",
+    "prompt": "根据自己的口味调整盐等调料。",
+    "clue": "Adjust seasoning until the flavor suits you.",
+    "aliases": []
+  },
+  {
+    "id": "cooking-practice-07",
+    "lesson": "cooking/meal-prep",
+    "mode": "word",
+    "answer": "an airtight container",
+    "prompt": "盖好后可以隔绝外部空气的盒子。",
+    "clue": "A food container sealed against air.",
+    "aliases": [
+      "airtight container"
+    ]
+  },
+  {
+    "id": "cooking-practice-08",
+    "lesson": "cooking/market",
+    "mode": "word",
+    "answer": "sold by weight",
+    "prompt": "商品按重量计价。",
+    "clue": "The price depends on how much it weighs.",
+    "aliases": [
+      "priced by weight"
+    ]
+  },
+  {
+    "id": "cooking-practice-09",
+    "lesson": "cooking/recipe",
+    "mode": "word",
+    "answer": "a slurry",
+    "prompt": "粉类和冷液体调成、常用来勾芡的混合液。",
+    "clue": "A mixture of starch and liquid used to thicken a sauce.",
+    "aliases": [
+      "slurry"
+    ]
+  },
+  {
+    "id": "cooking-practice-10",
+    "lesson": "cooking/heat",
+    "mode": "word",
+    "answer": "carryover cooking",
+    "prompt": "离火后残余热量仍继续把食材加热。",
+    "clue": "Residual heat continues cooking food after it leaves the heat.",
+    "aliases": []
+  },
+  {
+    "id": "clip-tr6xszvb-ze",
+    "lesson": "basketball/02-commentary",
+    "mode": "listen",
+    "provider": "NBA",
+    "url": "https://www.youtube.com/watch?v=tr6XsZVb-ZE",
+    "locate": "听最后一投后的解说，留意比分变化。",
+    "prompt": "这记三分如何改变比分？",
+    "answer": "It tied the game",
+    "options": [
+      "It gave Miami a three-point lead",
+      "It cut the deficit to one"
+    ],
+    "clue": "Allen’s three brought Miami level in Game 6.",
+    "title": "Ray Allen 的扳平三分",
+    "group": "比赛解说"
+  },
+  {
+    "id": "clip-ipsladh6sna",
+    "lesson": "basketball/02-commentary",
+    "mode": "listen",
+    "provider": "NBA",
+    "url": "https://www.youtube.com/watch?v=IpSLadH6sNA",
+    "locate": "听解说和现场反应，分辨这是单场表现还是生涯里程碑。",
+    "prompt": "Curry 打破的是哪项纪录？",
+    "answer": "The NBA career record for made three-pointers",
+    "options": [
+      "The record for free throws in a game",
+      "The single-season assists record"
+    ],
+    "clue": "This was the NBA career record for made threes.",
+    "title": "Stephen Curry 刷新三分纪录",
+    "group": "比赛解说"
+  },
+  {
+    "id": "clip-lk46aqyxsgu",
+    "lesson": "basketball/02-commentary",
+    "mode": "listen",
+    "provider": "NBA",
+    "url": "https://www.youtube.com/watch?v=lK46aqYxSGU",
+    "locate": "选一个回合，留意解说如何称呼防守终结动作。",
+    "prompt": "这辑集锦集中展示哪种防守动作？",
+    "answer": "Blocked shots",
+    "options": [
+      "Defensive rebounds",
+      "Drawn charges"
+    ],
+    "clue": "A block stops or deflects an opponent’s shot.",
+    "title": "LeBron James 的十佳封盖",
+    "group": "比赛解说"
+  },
+  {
+    "id": "clip-qdzfs3aj3uk",
+    "lesson": "football/premier-league-classic-highlights",
+    "mode": "listen",
+    "provider": "Man City",
+    "url": "https://www.youtube.com/watch?v=QdZfs3aj3uk",
+    "locate": "听开头绝杀的解说，留意进球除了赢球还带来什么结果。",
+    "prompt": "解说宣布这粒绝杀帮助曼城拿到了什么？",
+    "answer": "The league title",
+    "options": [
+      "A draw",
+      "A place in the FA Cup final"
+    ],
+    "clue": "The commentator explicitly announces that City win the title.",
+    "title": "曼城 3–2 QPR · Aguero 绝杀",
+    "group": "英超"
+  },
+  {
+    "id": "clip-mlnugrq7xoa",
+    "lesson": "football/premier-league-classic-highlights",
+    "mode": "listen",
+    "provider": "Leicester City",
+    "url": "https://www.youtube.com/watch?v=mLnUGrQ7XOA",
+    "locate": "听开场 Van Persie 射门后的解说，记下扑救者的名字。",
+    "prompt": "开场是谁扑出了 Van Persie 的射门？",
+    "answer": "Kasper Schmeichel",
+    "options": [
+      "David de Gea",
+      "Jonny Evans"
+    ],
+    "clue": "The commentators name Kasper Schmeichel after his early save.",
+    "title": "莱斯特城 5–3 曼联",
+    "group": "英超",
+    "externalOnly": true,
+    "fallbackUrl": "https://www.premierleague.com/en/video/4397269/leicester-city-v-manchester-united-2014-15-8-minute-highlights"
+  },
+  {
+    "id": "clip-pkepltepjm0",
+    "lesson": "football/02-commentary",
+    "mode": "listen",
+    "provider": "Liverpool FC",
+    "url": "https://www.youtube.com/watch?v=pkEpLtePJm0&t=88s",
+    "locate": "听决定性进球的解说，注意 quickly 修饰什么动作。",
+    "prompt": "这个进球来自怎样的重启方式？",
+    "answer": "A quickly taken corner",
+    "options": [
+      "A long throw-in",
+      "A short goal kick"
+    ],
+    "clue": "Trent Alexander-Arnold took the corner quickly and found Divock Origi.",
+    "title": "利物浦对巴萨 · 快发角球",
+    "group": "比赛解说"
+  },
+  {
+    "id": "clip-2pyyedl1bjk",
+    "lesson": "tennis/02-commentary",
+    "mode": "listen",
+    "provider": "Wimbledon",
+    "url": "https://www.youtube.com/watch?v=2PYyEDl1bJk",
+    "locate": "听裁判在最后一分后宣报的盘比分。",
+    "prompt": "裁判最后宣报的三个盘比分是什么？",
+    "answer": "6–4, 7–5, 6–4",
+    "options": [
+      "6–4, 6–4, 7–5",
+      "7–5, 6–4, 6–4"
+    ],
+    "clue": "The umpire announces a straight-sets win for Murray with scores of 6–4, 7–5, and 6–4.",
+    "title": "Andy Murray 赢得 2013 温网",
+    "group": "比赛解说"
+  },
+  {
+    "id": "clip-mhsg2m25pzy",
+    "lesson": "tennis/02-commentary",
+    "mode": "listen",
+    "provider": "Wimbledon",
+    "url": "https://www.youtube.com/watch?v=mHsg2M25PzY&t=28s",
+    "locate": "听回放开头的赛前采访，记下 Nadal 想专注做什么。",
+    "prompt": "开场采访中，Nadal 说自己眼下专注于什么？",
+    "answer": "Playing his best tennis",
+    "options": [
+      "Studying his opponent’s serve statistics",
+      "Celebrating the result"
+    ],
+    "clue": "Before walking onto Centre Court, Nadal says he is focused on trying to play his best tennis.",
+    "title": "2008 温网男单决赛全场",
+    "group": "完整回放"
+  },
+  {
+    "id": "clip-phgjouv0bua",
+    "lesson": "workplace/scenario-13",
+    "mode": "listen",
+    "provider": "TED",
+    "url": "https://www.youtube.com/watch?v=phgjouv0BUA&t=271s",
+    "locate": "听演讲的题旨和建议，记录一个可用于会议讨论的表达。",
+    "prompt": "演讲主要讨论如何在分歧中做到什么？",
+    "answer": "Find common ground",
+    "options": [
+      "Avoid every difficult conversation",
+      "Make the discussion personal"
+    ],
+    "clue": "Dhar discusses disagreeing productively and finding common ground.",
+    "title": "Julia Dhar · 怎样有建设性地表达分歧",
+    "group": "演讲"
+  },
+  {
+    "id": "clip-3bokz0exros",
+    "lesson": "workplace/scenario-13",
+    "mode": "listen",
+    "provider": "TED",
+    "url": "https://www.youtube.com/watch?v=3boKz0Exros&t=79s",
+    "locate": "听开头举例，随后注意她怎样描述临时协作。",
+    "prompt": "演讲的主题是什么？",
+    "answer": "How strangers can work together as a team",
+    "options": [
+      "How to calculate a project budget",
+      "How to negotiate a salary"
+    ],
+    "clue": "Edmondson focuses on teaming among people who may not have worked together before.",
+    "title": "Amy Edmondson · 怎样把陌生人组成团队",
+    "group": "演讲"
+  },
+  {
+    "id": "clip-csohjlyqi2a",
+    "lesson": "workplace/scenario-13",
+    "mode": "listen",
+    "provider": "TED",
+    "url": "https://www.youtube.com/watch?v=cSohjlYQI2A&t=370s",
+    "locate": "找讲者介绍 RASA 的部分，听各个字母对应的词。",
+    "prompt": "RASA 的最后一个 A 代表什么？",
+    "answer": "Ask",
+    "options": [
+      "Agree",
+      "Act"
+    ],
+    "clue": "RASA stands for Receive, Appreciate, Summarize, and Ask.",
+    "title": "Julian Treasure · 五个改善聆听的方法",
+    "group": "演讲"
+  },
+  {
+    "id": "clip-hwp7wqkmece",
+    "lesson": "software-engineering/daily",
+    "mode": "listen",
+    "provider": "Fireship",
+    "url": "https://www.youtube.com/watch?v=hwP7WQkmECE",
+    "locate": "听讲者介绍 Git 时使用的类别名称。",
+    "prompt": "Git 属于什么工具？",
+    "answer": "A version control system",
+    "options": [
+      "A relational database",
+      "A browser rendering engine"
+    ],
+    "clue": "Git tracks changes as a version control system.",
+    "title": "100 秒认识 Git",
+    "group": "技术讲解"
+  },
+  {
+    "id": "clip-g2fqalgmopo",
+    "lesson": "software-engineering/ai",
+    "mode": "listen",
+    "provider": "Google Cloud Tech",
+    "url": "https://www.youtube.com/watch?v=G2fqAlgmoPo&t=378s",
+    "locate": "听开头的定义，留意讲者如何概括生成式模型的产出。",
+    "prompt": "讲者用什么能力概括生成式 AI？",
+    "answer": "Generating new content",
+    "options": [
+      "Only sorting data by date",
+      "Only checking network connectivity"
+    ],
+    "clue": "The introduction describes generating new content, such as text or images.",
+    "title": "生成式 AI 入门",
+    "group": "技术讲解"
+  },
+  {
+    "id": "clip-9ht-gi2zoxo",
+    "lesson": "tv-series/scene-workshop",
+    "mode": "listen",
+    "provider": "The Office",
+    "url": "https://www.youtube.com/watch?v=9Ht_GI2zOxo",
+    "locate": "听办公室开始混乱后的指令，记录一句呼喊。",
+    "prompt": "这场混乱由什么引起？",
+    "answer": "A simulated fire emergency",
+    "options": [
+      "An unexpected visitor",
+      "A canceled meeting"
+    ],
+    "clue": "Dwight sets up a fire drill for his colleagues.",
+    "title": "办公室 · Dwight 的消防演习",
+    "group": "剧集对白"
+  },
+  {
+    "id": "clip-btem0q-vmmg",
+    "lesson": "tv-series/scene-workshop",
+    "mode": "listen",
+    "provider": "The Office",
+    "url": "https://www.youtube.com/watch?v=bTEm0q-VMmg",
+    "locate": "听开场独白中 Kevin 怎样介绍带来的食物。",
+    "prompt": "Kevin 带了什么进办公室？",
+    "answer": "A pot of chili",
+    "options": [
+      "A tray of cookies",
+      "A box of sandwiches"
+    ],
+    "clue": "Kevin explains that he brings in his famous chili.",
+    "title": "办公室 · Kevin 的招牌辣炖肉",
+    "group": "剧集对白"
+  },
+  {
+    "id": "clip-etm-vwwkqgg",
+    "lesson": "tv-series/scene-workshop",
+    "mode": "listen",
+    "provider": "HBO",
+    "url": "https://www.youtube.com/watch?v=eTm-vwWkqgg",
+    "locate": "听 Logan 开头说自己原本希望家人来做什么。",
+    "prompt": "Logan 说原本希望家人来参加什么？",
+    "answer": "His party",
+    "options": [
+      "A board vote",
+      "A press conference"
+    ],
+    "clue": "Logan says he wanted them at his party.",
+    "title": "继承之战 · Logan 道歉",
+    "group": "剧集对白"
+  },
+  {
+    "id": "clip-fallhxl6cma",
+    "lesson": "celebrity-interviews/conan",
+    "mode": "listen",
+    "provider": "First We Feast",
+    "url": "https://www.youtube.com/watch?v=FALlhXl6CmA",
+    "locate": "留意节目从开场起怎样把提问与嘉宾的现场挑战结合起来。",
+    "prompt": "这期访谈用什么作为贯穿全程的挑战？",
+    "answer": "Eating increasingly spicy wings",
+    "options": [
+      "Making a cake from scratch",
+      "Guessing songs from short clips"
+    ],
+    "clue": "The questions are paired with progressively hotter wings.",
+    "title": "Hot Ones · Conan 边吃辣翅边受访",
+    "group": "电视访谈"
+  },
+  {
+    "id": "clip-b1tmth0fjyc",
+    "lesson": "celebrity-interviews/conan",
+    "mode": "listen",
+    "provider": "Team Coco",
+    "url": "https://www.youtube.com/watch?v=B1tmTh0FJyc",
+    "locate": "听 Jordan 提到当年拍摄地点时怎样描述背景。",
+    "prompt": "Jordan 在回顾 Conan 的哪段行程？",
+    "answer": "Italy",
+    "options": [
+      "Australia",
+      "Canada"
+    ],
+    "clue": "The interview revisits their Italy trip.",
+    "title": "Jordan Schlansky 回顾 Conan in Italy",
+    "group": "播客访谈"
+  },
+  {
+    "id": "clip-x3n5pk8fklg",
+    "lesson": "celebrity-interviews/hosting",
+    "mode": "listen",
+    "provider": "Late Night with Seth Meyers",
+    "url": "https://www.youtube.com/watch?v=X3n5Pk8fkLg",
+    "locate": "选听一个对话来回，记录对方怎样接住玩笑。",
+    "prompt": "这一段以哪种形式进行？",
+    "answer": "A day-drinking segment",
+    "options": [
+      "A formal awards speech",
+      "A red-carpet interview"
+    ],
+    "clue": "The segment is an informal exchange set around drinks and games.",
+    "title": "Seth Meyers 与 Rihanna 的 Day Drinking",
+    "group": "电视访谈"
+  },
+  {
+    "id": "clip-viunddenndu",
+    "lesson": "cooking/heat",
+    "mode": "listen",
+    "provider": "Jacques Pépin Foundation",
+    "url": "https://www.youtube.com/watch?v=viUNdDENnDU",
+    "locate": "比较两种做法，听作者如何描述蛋的质地和翻卷动作。",
+    "prompt": "教程对照了哪两种做法？",
+    "answer": "A standard omelet and a classic French omelet",
+    "options": [
+      "Poached eggs and soft-boiled eggs",
+      "Scrambled eggs and a soufflé"
+    ],
+    "clue": "Pépin demonstrates two styles of omelet.",
+    "title": "普通煎蛋卷与法式煎蛋卷",
+    "group": "烹饪教学"
+  },
+  {
+    "id": "clip-jqd6s6v4tyu",
+    "lesson": "cooking/heat",
+    "mode": "listen",
+    "provider": "J. Kenji López-Alt",
+    "url": "https://www.youtube.com/watch?v=jQD6S6v4TyU",
+    "locate": "听完开头引用的另一位厨师的意见，再听 Kenji 说自己的偏好。",
+    "prompt": "Kenji 说自己煎蛋时，想保留哪种味道？",
+    "answer": "He wants it to taste fried",
+    "options": [
+      "He wants it to taste poached",
+      "He wants it to taste smoked"
+    ],
+    "clue": "Kenji distinguishes his own preference from the book excerpt he reads at the beginning.",
+    "title": "Kenji · 脆边煎蛋",
+    "group": "烹饪教学"
+  },
+  {
+    "id": "clip-hrgj3ssioc0",
+    "lesson": "cooking/heat",
+    "mode": "listen",
+    "provider": "Jacques Pépin Foundation",
+    "url": "https://www.youtube.com/watch?v=hRgj3ssioC0",
+    "locate": "听讲者如何介绍这道菜，再记下一个动作动词。",
+    "prompt": "讲者示范的主要菜品是什么？",
+    "answer": "A French picnic omelet",
+    "options": [
+      "An egg custard",
+      "A quiche with a pastry crust"
+    ],
+    "clue": "The dish is a French picnic omelet.",
+    "title": "Jacques Pépin · 法式野餐蛋卷",
+    "group": "烹饪教学"
+  },
+  {
+    "id": "magic-assists",
+    "lesson": "basketball/02-commentary",
+    "mode": "listen",
+    "provider": "NBA",
+    "url": "https://www.youtube.com/watch?v=9cEYGS8rc3I",
+    "locate": "挑一球，用 draw a defender、passing lane 或 no-look pass 描述传球。",
+    "prompt": "这辑集锦突出的是 Magic Johnson 的哪项技术？",
+    "answer": "Setting up teammates to score",
+    "options": [
+      "Blocking shots at the rim",
+      "Shooting free throws"
+    ],
+    "clue": "An assist is a pass that directly leads to a teammate scoring.",
+    "title": "Magic Johnson 的十佳助攻",
+    "group": "比赛解说"
+  },
+  {
+    "id": "wimbledon-tiebreak",
+    "lesson": "tennis/03-interviews",
+    "mode": "listen",
+    "provider": "Wimbledon",
+    "url": "https://www.youtube.com/watch?v=gAZBtnAuRh0",
+    "locate": "听夺冠后的采访开头，留意 Murray 回顾一个没能直接拿下最后一局的比分。",
+    "prompt": "Murray 回想最后一个发球局时，提到了什么比分？",
+    "answer": "40–love",
+    "options": [
+      "15–all",
+      "30–40"
+    ],
+    "clue": "Murray refers to his chance to close the final game out at 40–love.",
+    "title": "2013 温网 · Murray 回顾最后一局",
+    "group": "球员采访"
+  },
+  {
+    "id": "got-winter",
+    "lesson": "tv-series/got-subtext",
+    "mode": "listen",
+    "provider": "HBO",
+    "url": "https://www.youtube.com/watch?v=5CaI6KjyKTc",
+    "locate": "听两人谈到 Jaime，留意 Cersei 怎样交代他们的亲属关系。",
+    "prompt": "Cersei 明确说 Jaime 是她的什么人？",
+    "answer": "Her brother",
+    "options": [
+      "Her cousin",
+      "Her uncle"
+    ],
+    "clue": "Cersei describes Jaime as her brother and says they shared a womb.",
+    "title": "权力的游戏 · Ned 与 Cersei 的对质",
+    "group": "剧集对白"
+  },
+  {
+    "id": "react-overview",
+    "lesson": "software-engineering/frontend",
+    "mode": "listen",
+    "provider": "Fireship",
+    "url": "https://www.youtube.com/watch?v=Tn6-PIqc4UM",
+    "locate": "听辨 component 和 state，用两句话向同事介绍这两个概念。",
+    "prompt": "视频讨论的是哪个前端库？",
+    "answer": "React",
+    "options": [
+      "Express",
+      "Pandas"
+    ],
+    "clue": "The clip introduces React and its role in building user interfaces.",
+    "title": "100 秒认识 React",
+    "group": "技术讲解"
+  },
+  {
+    "id": "google-interview",
+    "lesson": "software-engineering/interview-coding",
+    "mode": "listen",
+    "provider": "Life at Google",
+    "url": "https://www.youtube.com/watch?v=we7ba0slWrc",
+    "locate": "记录一条准备建议，用 The interviewer wants to see how I… 开头复述。",
+    "prompt": "视频针对的是哪一类面试？",
+    "answer": "A technical interview",
+    "options": [
+      "A press interview",
+      "A visa interview"
+    ],
+    "clue": "The speaker discusses preparing for technical interview questions.",
+    "title": "Google 技术面试准备",
+    "group": "技术讲解"
+  },
+  {
+    "id": "babish-eggs",
+    "lesson": "cooking/heat",
+    "mode": "listen",
+    "provider": "Binging with Babish",
+    "url": "https://www.youtube.com/watch?v=xBGoJUxxRqU",
+    "locate": "挑一种做法，按顺序写下三个动作动词，再对照画面复述。",
+    "prompt": "这一集围绕哪种食材展开？",
+    "answer": "Eggs",
+    "options": [
+      "Rice",
+      "Tomatoes"
+    ],
+    "clue": "The episode demonstrates different ways of cooking eggs.",
+    "title": "Babish · 鸡蛋的不同做法",
+    "group": "烹饪教学"
+  },
+  {
+    "id": "cat-basketball-followup",
+    "lesson": "basketball/04-tactics",
+    "mode": "cats",
+    "answer": "Set a screen for me.",
+    "prompt": "银渐层想让队友做有球掩护，该怎么喊？",
+    "clue": "A teammate screens the on-ball defender to help the ball handler create space.",
+    "options": [
+      "Take the free throw.",
+      "Stay on the bench."
+    ],
+    "alt": "两只猫在室内球场；后墙上有一块篮板，板下装有金属圆环和悬垂的网。"
+  },
+  {
+    "id": "cat-football-followup",
+    "lesson": "football/02-commentary",
+    "mode": "cats",
+    "answer": "It’s all square again.",
+    "prompt": "虎斑猫在看台上听到主队刚扳成 2–2。它可以怎么说？",
+    "clue": "All square means the two teams are level.",
+    "options": [
+      "We’re two goals down.",
+      "They’ve taken the lead."
+    ],
+    "alt": "两只猫在草地追球，身后有两根立柱、一根横梁和一张网。"
+  },
+  {
+    "id": "cat-tennis-followup",
+    "lesson": "tennis/doubles-communication",
+    "mode": "cats",
+    "answer": "I’ve got it!",
+    "prompt": "银渐层要接双打中间球，怎么让搭档知道？",
+    "clue": "Call early so both partners know who will play the ball.",
+    "options": [
+      "Can we change ends?",
+      "Let’s replay the point."
+    ],
+    "alt": "白猫旁边地上有球拍，虎斑猫前爪旁有一个黄色小球。"
+  },
+  {
+    "id": "cat-workplace-followup",
+    "lesson": "workplace/quick-messages",
+    "mode": "cats",
+    "answer": "Could we move it to Thursday?",
+    "prompt": "虎斑猫周三脱不开身，想把会议改到周四。怎么接话？",
+    "clue": "Offer a concrete alternative when rescheduling a meeting.",
+    "options": [
+      "Could we wrap it up now?",
+      "Could you keep the original time?"
+    ],
+    "alt": "两只猫在办公桌和便笺板旁。"
+  },
+  {
+    "id": "cat-software-engineering-followup",
+    "lesson": "software-engineering/debugging",
+    "mode": "cats",
+    "answer": "Can you reproduce the issue?",
+    "prompt": "银渐层想确认同事能不能再次触发同一个故障。该怎么问？",
+    "clue": "Reproduce means to make the same failure happen again.",
+    "options": [
+      "Can you push the release now?",
+      "Can you remove the old branch?"
+    ],
+    "alt": "两只猫在电脑和键盘旁。"
+  },
+  {
+    "id": "cat-tv-series-followup",
+    "lesson": "tv-series/got-subtext",
+    "mode": "cats",
+    "answer": "That sounds like a warning.",
+    "prompt": "银渐层听完一段表面客气、实则带威胁的对白。它怎么解读？",
+    "clue": "A warning can be implied by context without using direct threatening language.",
+    "options": [
+      "That sounds like a compliment.",
+      "That resolves the dispute."
+    ],
+    "alt": "两只猫坐在沙发上。"
+  },
+  {
+    "id": "cat-celebrity-interviews-followup",
+    "lesson": "celebrity-interviews/hosting",
+    "mode": "cats",
+    "answer": "What happened next?",
+    "prompt": "虎斑猫主持访谈，想请嘉宾把刚才的故事讲下去。怎么问？",
+    "clue": "A short follow-up helps a guest continue a story.",
+    "options": [
+      "What’s your booking reference?",
+      "Could we settle the bill?"
+    ],
+    "alt": "白猫坐在访谈椅上，虎斑猫在话筒旁。"
+  },
+  {
+    "id": "cat-cooking-followup",
+    "lesson": "cooking/prep",
+    "mode": "cats",
+    "answer": "Let’s mince the garlic.",
+    "prompt": "食谱要求把蒜切得很细，银渐层怎么转述？",
+    "clue": "To mince garlic is to chop it very finely.",
+    "options": [
+      "Let’s peel the potatoes.",
+      "Let’s toast the bread."
+    ],
+    "alt": "两只猫在厨房台边，中间的碗里有一件手柄连着数根弯曲金属丝的工具。"
+  }
+]
