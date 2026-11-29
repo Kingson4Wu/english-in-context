@@ -1505,6 +1505,10 @@ details[open] > summary::after {
   padding-inline: 8px;
 }
 .standalone .top {
+  /* WebKit samples sticky or fixed surfaces at the status-bar edge. */
+  position: sticky;
+  top: 0;
+  z-index: 5;
   padding-left: env(safe-area-inset-left, 0px);
   padding-right: env(safe-area-inset-right, 0px);
 }
